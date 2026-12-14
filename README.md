@@ -29,6 +29,7 @@ Free, tracker-free tools that run directly from these datasets (no sign-up, calc
 
 - Hub: https://xix.maison/en/tools (FR: /fr/outils, DE: /de/rechner)
 - COA Heavy Metals Calculator (ppm to µg/day): https://xix.maison/en/tools/coa-heavy-metals-calculator
+- EU Vitamin & Mineral Limit Checker (NRV %, EFSA UL, BfR, Luxembourg, Switzerland): https://xix.maison/en/tools/eu-vitamin-mineral-limit-checker
 
 ## License
 

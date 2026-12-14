@@ -302,5 +302,10 @@
     "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln-2024.pdf",
     "https://legilux.public.lu/eli/etat/leg/rgd/2026/07/27/a420/jo",
     "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/12750-Food-safety-vitamins-and-minerals-added-to-food-minimum-and-maximum-levels-_en"
-  ]
+  ],
+  "interactive_tool_urls": {
+    "fr": "https://xix.maison/fr/outils/calculateur-doses-vitamines-mineraux",
+    "en": "https://xix.maison/en/tools/eu-vitamin-mineral-limit-checker",
+    "de": "https://xix.maison/de/rechner/vitamine-hoechstmengen-rechner"
+  }
 }
