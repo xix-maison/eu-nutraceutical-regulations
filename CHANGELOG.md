@@ -1,0 +1,15 @@
+# Changelog
+
+All factual corrections and regulatory updates to these datasets are logged publicly with previous and revised values.
+Verification methodology: https://xix.maison/en/dossiers/methodology
+
+## [1.1.0] - 2026-12-14
+
+### Added
+- `data/eu-micronutrient-limits.json`: 12 vitamins and minerals with EU NRV (Regulation (EU) 1169/2011), EFSA tolerable upper intake levels (Version 11, August 2025), French DGCCRF/DGAL sanitary recommendations, German BfR Opinion 006/2024 proposals, Luxembourg Grand-Ducal Regulation of 27 July 2026 binding caps, and Swiss VNem notes. Includes the EU harmonization status record (Directive 2002/46/EC Article 5, planning record updated 2026-11-30, target adoption Q1 2028).
+
+## [1.0.0] - 2026-12-13
+
+### Added
+- `data/eu-novel-food-limits.json`: 14 nutraceutical actives verified against EUR-Lex (Regulation (EU) 2015/2283 and Implementing Regulation (EU) 2017/2470), including UK/Switzerland status and RASFF signals.
+- `data/supplement-coa-limits.json`: Heavy metal caps, botanical PAHs/PAs, new MOAH caps under Regulation (EU) 2026/2695 (applicable from January 1, 2027), USP <2232>, California Prop 65, Health Canada NHP thresholds (including July 2026 draft consultation note), and microbiology benchmarks ((EC) 2073/2005, (EU) 2024/2895, Ph. Eur. 5.1.4 / 5.1.8).

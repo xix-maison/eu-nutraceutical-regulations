@@ -1,0 +1,203 @@
+{
+  "dataset_name": "Food Supplement COA Regulatory Thresholds (Heavy Metals, MOAH, PAHs, PAs, Microbiology)",
+  "publisher": "XIX (https://xix.maison)",
+  "jurisdictions": [
+    "European Union",
+    "United States (FDA / USP <2232> / California Prop 65)",
+    "Canada (Health Canada NHP)"
+  ],
+  "last_verified_date": "2026-12-13",
+  "methodology_url": "https://xix.maison/en/dossiers/methodology",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "conversion_formula": "daily_exposure_ug = concentration_mg_per_kg * daily_serving_g (1 mg/kg = 1 ppm = 1 ug/g = 1000 ppb)",
+  "source_urls": {
+    "eu_2023_915": "https://eur-lex.europa.eu/eli/reg/2023/915/oj",
+    "eu_2026_2695_moah": "https://eur-lex.europa.eu/eli/reg/2026/2695/oj",
+    "eu_2026_2696_moh_methods": "https://eur-lex.europa.eu/eli/reg_impl/2026/2696/oj",
+    "ec_2073_2005_microbiology": "https://eur-lex.europa.eu/eli/reg/2005/2073/oj",
+    "eu_2024_2895_listeria": "https://eur-lex.europa.eu/eli/reg/2024/2895/oj",
+    "iso_17025": "https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html",
+    "oehha_prop_65": "https://oehha.ca.gov/proposition-65",
+    "health_canada_nhp_guide": "https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription/legislation-guidelines/guidance-documents/quality-guide.html"
+  },
+  "heavy_metals": [
+    {
+      "element": "Lead (Pb)",
+      "eu_2023_915": {
+        "max_level_mg_per_kg": 3.0,
+        "annex_entry": "3.1.28",
+        "legal_status": "mandatory"
+      },
+      "us_fda_federal": {
+        "numeric_limit": null,
+        "notes": "No federal numeric cap; governed by 21 CFR Part 111 cGMP manufacturer specifications"
+      },
+      "usp_2232": {
+        "pde_ug_per_day": 5.0,
+        "body_weight_basis_kg": 50,
+        "legal_status": "voluntary"
+      },
+      "california_prop_65": {
+        "madl_repro_ug_per_day": 0.5,
+        "nsrl_cancer_oral_ug_per_day": 15.0,
+        "legal_status": "safe_harbor_warning_threshold"
+      },
+      "health_canada_nhp": {
+        "in_force_ug_per_day_70kg": 10.0,
+        "in_force_ug_per_kg_bw_day": 0.14,
+        "draft_consultation_2026_07_ug_per_day": 5.0
+      },
+      "recommended_method": "ICP-MS (LOQ <= 0.01-0.05 mg/kg)"
+    },
+    {
+      "element": "Cadmium (Cd)",
+      "eu_2023_915": {
+        "max_level_mg_per_kg": 1.0,
+        "seaweed_or_bivalve_80pct_max_mg_per_kg": 3.0,
+        "annex_entry": "3.2.21.1 / 3.2.21.2",
+        "legal_status": "mandatory"
+      },
+      "us_fda_federal": {
+        "numeric_limit": null,
+        "notes": "No federal numeric cap"
+      },
+      "usp_2232": {
+        "pde_ug_per_day": 5.0,
+        "body_weight_basis_kg": 50,
+        "legal_status": "voluntary"
+      },
+      "california_prop_65": {
+        "madl_oral_ug_per_day": 4.1,
+        "legal_status": "safe_harbor_warning_threshold"
+      },
+      "health_canada_nhp": {
+        "in_force_ug_per_day_70kg": 6.0,
+        "in_force_ug_per_kg_bw_day": 0.09,
+        "draft_consultation_2026_07_ug_per_day": 5.0
+      },
+      "recommended_method": "ICP-MS"
+    },
+    {
+      "element": "Mercury (Hg)",
+      "eu_2023_915": {
+        "max_level_mg_per_kg": 0.1,
+        "annex_entry": "3.3.2",
+        "basis": "total_mercury",
+        "legal_status": "mandatory"
+      },
+      "us_fda_federal": {
+        "numeric_limit": null,
+        "notes": "No federal numeric cap"
+      },
+      "usp_2232": {
+        "total_mercury_pde_ug_per_day": 15.0,
+        "methylmercury_pde_ug_per_day": 2.0,
+        "body_weight_basis_kg": 50,
+        "legal_status": "voluntary"
+      },
+      "california_prop_65": {
+        "official_oehha_threshold": null,
+        "legal_status": "no_official_safe_harbor_level"
+      },
+      "health_canada_nhp": {
+        "in_force_total_ug_per_day_70kg": 20.0,
+        "in_force_methylmercury_ug_per_day": 2.0,
+        "draft_consultation_2026_07_total_ug_per_day": 15.0
+      },
+      "recommended_method": "ICP-MS (HPLC-ICP-MS speciation if total exceeds strict threshold)"
+    },
+    {
+      "element": "Arsenic (As)",
+      "eu_2023_915": {
+        "max_level_mg_per_kg": null,
+        "annex_entry": null,
+        "legal_status": "no_specific_eu_limit_for_food_supplements"
+      },
+      "us_fda_federal": {
+        "numeric_limit": null,
+        "notes": "No federal numeric cap"
+      },
+      "usp_2232": {
+        "inorganic_arsenic_pde_ug_per_day": 15.0,
+        "body_weight_basis_kg": 50,
+        "legal_status": "voluntary"
+      },
+      "california_prop_65": {
+        "nsrl_oral_inorganic_ug_per_day": 10.0,
+        "legal_status": "safe_harbor_warning_threshold"
+      },
+      "health_canada_nhp": {
+        "in_force_total_ug_per_day_70kg": 10.0,
+        "in_force_inorganic_ug_per_day": 2.1,
+        "draft_consultation_2026_07_inorganic_ug_per_day": 15.0
+      },
+      "recommended_method": "ICP-MS (HPLC-ICP-MS speciation for inorganic arsenic if total exceeds strict threshold)"
+    }
+  ],
+  "other_eu_botanical_contaminants": [
+    {
+      "contaminant": "Polycyclic aromatic hydrocarbons (PAHs: Benzo[a]pyrene / Sum of 4 PAHs)",
+      "regulation": "Regulation (EU) 2023/915, Annex I entry 5.1.16",
+      "scope": "Food supplements containing botanicals, propolis, royal jelly, or spirulina",
+      "max_level_ug_per_kg": {
+        "benzo_a_pyrene": 10.0,
+        "sum_of_4_pahs": 50.0
+      }
+    },
+    {
+      "contaminant": "Pyrrolizidine alkaloids (PAs)",
+      "regulation": "Regulation (EU) 2023/915, Annex I entries 2.4.10 and 2.4.11",
+      "scope": "Food supplements containing botanical preparations (400 ug/kg) or pollen-based products (500 ug/kg)",
+      "max_level_ug_per_kg": {
+        "botanical_preparations": 400.0,
+        "pollen_based": 500.0
+      }
+    },
+    {
+      "contaminant": "Mineral oil aromatic hydrocarbons (MOAH, C10-C50)",
+      "regulation": "Regulation (EU) 2026/2695 (amending EU 2023/915 Annex I section 5.5) and Implementing Regulation (EU) 2026/2696",
+      "scope": "Food supplements",
+      "max_level_mg_per_kg": {
+        "from_2027_01_01": 10.0,
+        "from_2030_01_01": 5.0
+      }
+    }
+  ],
+  "microbiology_benchmarks": [
+    {
+      "standard": "EU Regulation (EC) 2073/2005 (amended by EU 2024/2895 from 2026-07-01)",
+      "legal_status": "mandatory_food_law",
+      "notes": "No general microbiological criteria for dry encapsulated supplements; 2024/2895 tightens Listeria monocytogenes criteria for ready-to-eat foods supporting bacterial growth (e.g. liquid/gel formats)"
+    },
+    {
+      "standard": "European Pharmacopoeia 5.1.4 (non-aqueous oral preparations)",
+      "legal_status": "voluntary_pharmaceutical_benchmark",
+      "tolerance_factor": 2,
+      "limits": {
+        "tamc_cfu_per_g": 1000,
+        "tymc_cfu_per_g": 100,
+        "e_coli": "absent in 1 g"
+      },
+      "natural_origin_special_provision": {
+        "tamc_cfu_per_g": 10000,
+        "tymc_cfu_per_g": 100,
+        "bile_tolerant_gram_negative_cfu_per_g": 100,
+        "salmonella": "absent in 10 g",
+        "e_coli": "absent in 1 g",
+        "staphylococcus_aureus": "absent in 1 g"
+      }
+    },
+    {
+      "standard": "European Pharmacopoeia 5.1.8 Category B (herbal extract preparations)",
+      "legal_status": "voluntary_pharmaceutical_benchmark",
+      "tolerance_factor": 5,
+      "limits": {
+        "tamc_cfu_per_g": 10000,
+        "tymc_cfu_per_g": 100,
+        "bile_tolerant_gram_negative_cfu_per_g": 100,
+        "e_coli": "absent in 1 g",
+        "salmonella": "absent in 25 g"
+      }
+    }
+  ]
+}

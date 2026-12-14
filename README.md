@@ -1,0 +1,28 @@
+# EU Nutraceutical Regulatory Datasets (Open Data)
+
+Structured, source-verified JSON datasets maintained by **XIX** ([xix.maison](https://xix.maison)), a French nutraceutical house rooted in Corrèze (department 19, France).
+
+Every threshold is verified directly against primary texts (EUR-Lex Official Journal acts, ISO/IEC 17025, European Pharmacopoeia EDQM, USP <2232>, OEHHA California Prop 65, Health Canada).
+
+## Datasets Included
+
+| File | Scope | Last Verified | Reference Dossier (EN / FR / DE) |
+| :--- | :--- | :--- | :--- |
+| `data/eu-novel-food-limits.json` | 14 nutraceutical molecules under EU Novel Food Regulation (EU) 2015/2283 & Union List (EU) 2017/2470, plus UK/CH status | 2026-12-13 | [EN](https://xix.maison/en/dossiers/eu-novel-food-limits) · [FR](https://xix.maison/fr/dossiers/plafonds-novel-food-europe) · [DE](https://xix.maison/de/dossiers/eu-novel-food-hoechstmengen) |
+| `data/supplement-coa-limits.json` | Heavy metals (EU 2023/915 vs. USP <2232>, Prop 65, Health Canada), PAHs/PAs, MOAH 2027 caps (EU 2026/2695), and microbiology | 2026-12-13 | [EN](https://xix.maison/en/dossiers/supplement-coa-iso-17025-heavy-metals) · [FR](https://xix.maison/fr/dossiers/certificat-analyse-coa-metaux-lourds) · [DE](https://xix.maison/de/dossiers/analysezertifikat-coa-schwermetalle-eu) |
+| `data/eu-micronutrient-limits.json` | 12 vitamins and minerals: EU NRV, EFSA tolerable upper intake levels (v11, August 2025), French DGCCRF/DGAL recommendations, German BfR Opinion 006/2024, Luxembourg 2026 binding caps, Swiss VNem notes | 2026-12-14 | [EN](https://xix.maison/en/dossiers/eu-vitamin-mineral-maximum-levels) · [FR](https://xix.maison/fr/dossiers/doses-maximales-vitamines-mineraux-europe) · [DE](https://xix.maison/de/dossiers/hoechstmengen-vitamine-mineralstoffe-eu) |
+
+Live canonical JSON endpoints served with CORS enabled (`Access-Control-Allow-Origin: *`):
+- `https://xix.maison/data/eu-novel-food-limits.json`
+- `https://xix.maison/data/supplement-coa-limits.json`
+- `https://xix.maison/data/eu-micronutrient-limits.json`
+
+## Methodology, Conflict Disclosure, and Corrections
+
+- **Verification protocol:** https://xix.maison/en/dossiers/methodology ([FR](https://xix.maison/fr/dossiers/methode) · [DE](https://xix.maison/de/dossiers/methodik))
+- **Conflict-of-interest disclosure:** XIX is a commercial nutraceutical house in pre-launch and is not a public agency or legal advisory firm. These datasets include molecules absent from the XIX formula and link directly to primary regulatory texts so any figure can be audited independently.
+- **Report an error or Official Journal update:** open an issue in this repository or email `contact@xix.maison` with a link to the primary official source. No figure is altered silently; all changes are recorded in `CHANGELOG.md` and in the public revision log on `xix.maison`.
+
+## License
+
+Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Attribution: `XIX (https://xix.maison)`.
