@@ -3,6 +3,11 @@
 All factual corrections and regulatory updates to these datasets are logged publicly with previous and revised values.
 Verification methodology: https://xix.maison/en/dossiers/methodology
 
+## [1.3.0] - 2026-12-14
+
+### Added
+- `data/eu-novel-food-limits.json`: typed top-level `molecules` array consolidating 13 unique molecules (the former NR-HM and fermented L-ergothioneine records are mapped as grade variants of `nr-cl` and `l-ergothioneine`; pterostilbene remains its own entry). Each molecule carries adult caps, pregnancy status/caps, age-tier child caps, grade options, `data_protection`, `uk_fsa_status`, `ch_osav_status`, regulation reference, neutral names and labelling notes. Magnesium L-threonate records both `adult_max_mg_elemental` (250) and `adult_max_mg_compound` (3000); beta-NMN records draft pending fields and milestones; fisetin records the RASFF 2026.4880 signal. Added `interactive_tool_urls` for the Novel Food status checker. Existing keys and entry records are preserved.
+
 ## [1.2.0] - 2026-12-14
 
 ### Added

@@ -8,7 +8,7 @@ Every threshold is verified directly against primary texts (EUR-Lex Official Jou
 
 | File | Scope | Last Verified | Reference Dossier (EN / FR / DE) |
 | :--- | :--- | :--- | :--- |
-| `data/eu-novel-food-limits.json` | 14 nutraceutical molecules under EU Novel Food Regulation (EU) 2015/2283 & Union List (EU) 2017/2470, plus UK/CH status | 2026-12-13 | [EN](https://xix.maison/en/dossiers/eu-novel-food-limits) · [FR](https://xix.maison/fr/dossiers/plafonds-novel-food-europe) · [DE](https://xix.maison/de/dossiers/eu-novel-food-hoechstmengen) |
+| `data/eu-novel-food-limits.json` | 14 entry records mapped to 13 unique molecules (typed `molecules` array) under EU Novel Food Regulation (EU) 2015/2283 & Union List (EU) 2017/2470, with adult/pregnancy/child caps, grade variants, data protection, RASFF signals and UK/CH status | 2026-12-14 | [EN](https://xix.maison/en/dossiers/eu-novel-food-limits) · [FR](https://xix.maison/fr/dossiers/plafonds-novel-food-europe) · [DE](https://xix.maison/de/dossiers/eu-novel-food-hoechstmengen) |
 | `data/supplement-coa-limits.json` | Heavy metals (EU 2023/915 vs. USP <2232>, Prop 65, Health Canada), PAHs/PAs, MOAH 2027 caps (EU 2026/2695), and microbiology | 2026-12-13 | [EN](https://xix.maison/en/dossiers/supplement-coa-iso-17025-heavy-metals) · [FR](https://xix.maison/fr/dossiers/certificat-analyse-coa-metaux-lourds) · [DE](https://xix.maison/de/dossiers/analysezertifikat-coa-schwermetalle-eu) |
 | `data/eu-micronutrient-limits.json` | 12 vitamins and minerals: EU NRV, EFSA tolerable upper intake levels (v11, August 2025), French DGCCRF/DGAL recommendations, German BfR Opinion 006/2024, Luxembourg 2026 binding caps, Swiss VNem notes | 2026-12-14 | [EN](https://xix.maison/en/dossiers/eu-vitamin-mineral-maximum-levels) · [FR](https://xix.maison/fr/dossiers/doses-maximales-vitamines-mineraux-europe) · [DE](https://xix.maison/de/dossiers/hoechstmengen-vitamine-mineralstoffe-eu) |
 
@@ -30,6 +30,7 @@ Free, tracker-free tools that run directly from these datasets (no sign-up, calc
 - Hub: https://xix.maison/en/tools (FR: /fr/outils, DE: /de/rechner)
 - COA Heavy Metals Calculator (ppm to µg/day): https://xix.maison/en/tools/coa-heavy-metals-calculator
 - EU Vitamin & Mineral Limit Checker (NRV %, EFSA UL, BfR, Luxembourg, Switzerland): https://xix.maison/en/tools/eu-vitamin-mineral-limit-checker
+- EU, UK & Swiss Novel Food Status Checker (13 molecules, population caps, grade rules, 5-year data protection): https://xix.maison/en/tools/eu-novel-food-status-checker
 
 ## License
 
