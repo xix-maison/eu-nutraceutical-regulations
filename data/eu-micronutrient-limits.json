@@ -1,6 +1,6 @@
 {
   "dataset_name": "EU Vitamin and Mineral Maximum Levels and Safety Benchmarks",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "last_verified": "2026-12-14",
   "publisher": "XIX (https://xix.maison)",
   "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -36,7 +36,9 @@
       "luxembourg_2026_binding": 1000,
       "switzerland_vnem_note": null,
       "mandatory_warnings": [],
-      "in_xix_formula": true
+      "in_xix_formula": true,
+      "switzerland_vnem_binding": null,
+      "is_mineral_elemental": false
     },
     {
       "id": "vitamin-d3",
@@ -55,7 +57,10 @@
       "luxembourg_2026_binding": 50,
       "switzerland_vnem_note": "70 ug/day binding cap (VNem, non-EU).",
       "mandatory_warnings": [],
-      "in_xix_formula": true
+      "in_xix_formula": true,
+      "switzerland_vnem_binding": 70,
+      "is_mineral_elemental": false,
+      "iu_per_unit": 40
     },
     {
       "id": "vitamin-k",
@@ -74,8 +79,14 @@
       "germany_bfr_status": "non_binding_recommendation",
       "luxembourg_2026_binding": 112.5,
       "switzerland_vnem_note": null,
-      "mandatory_warnings": ["Caution for individuals taking coumarin-type anticoagulant medications."],
-      "in_xix_formula": true
+      "mandatory_warnings": [
+        "Caution for individuals taking coumarin-type anticoagulant medications."
+      ],
+      "in_xix_formula": true,
+      "switzerland_vnem_binding": null,
+      "is_mineral_elemental": false,
+      "germany_bfr_k1_2024": 80,
+      "germany_bfr_k2_2024": 25
     },
     {
       "id": "vitamin-b5",
@@ -94,7 +105,9 @@
       "luxembourg_2026_binding": null,
       "switzerland_vnem_note": null,
       "mandatory_warnings": [],
-      "in_xix_formula": true
+      "in_xix_formula": true,
+      "switzerland_vnem_binding": null,
+      "is_mineral_elemental": false
     },
     {
       "id": "vitamin-b6",
@@ -112,8 +125,12 @@
       "germany_bfr_status": "non_binding_recommendation",
       "luxembourg_2026_binding": 4.2,
       "switzerland_vnem_note": null,
-      "mandatory_warnings": ["Peripheral neuropathy risk under chronic high intake."],
-      "in_xix_formula": false
+      "mandatory_warnings": [
+        "Peripheral neuropathy risk under chronic high intake."
+      ],
+      "in_xix_formula": false,
+      "switzerland_vnem_binding": null,
+      "is_mineral_elemental": false
     },
     {
       "id": "vitamin-b9-folate",
@@ -133,7 +150,9 @@
       "luxembourg_2026_binding": 400,
       "switzerland_vnem_note": "750 ug/day binding cap (VNem, non-EU).",
       "mandatory_warnings": [],
-      "in_xix_formula": true
+      "in_xix_formula": true,
+      "switzerland_vnem_binding": 750,
+      "is_mineral_elemental": false
     },
     {
       "id": "vitamin-b12",
@@ -152,7 +171,9 @@
       "luxembourg_2026_binding": null,
       "switzerland_vnem_note": null,
       "mandatory_warnings": [],
-      "in_xix_formula": true
+      "in_xix_formula": true,
+      "switzerland_vnem_binding": null,
+      "is_mineral_elemental": false
     },
     {
       "id": "vitamin-a-retinol",
@@ -172,8 +193,14 @@
       "germany_bfr_status": "non_binding_recommendation",
       "luxembourg_2026_binding": 1200,
       "switzerland_vnem_note": "Preformed retinol prohibited in supplements under VNem (beta-carotene only).",
-      "mandatory_warnings": ["Not advised for pregnant women, women planning pregnancy, or postmenopausal women (retinol).", "Not advised for smokers (beta-carotene)."],
-      "in_xix_formula": false
+      "mandatory_warnings": [
+        "Not advised for pregnant women, women planning pregnancy, or postmenopausal women (retinol).",
+        "Not advised for smokers (beta-carotene)."
+      ],
+      "in_xix_formula": false,
+      "switzerland_vnem_binding": 0,
+      "is_mineral_elemental": false,
+      "iu_per_unit": 3.3333
     },
     {
       "id": "zinc",
@@ -193,7 +220,9 @@
       "luxembourg_2026_binding": 15,
       "switzerland_vnem_note": "5.3 mg/day binding cap (VNem, non-EU).",
       "mandatory_warnings": [],
-      "in_xix_formula": true
+      "in_xix_formula": true,
+      "switzerland_vnem_binding": 5.3,
+      "is_mineral_elemental": true
     },
     {
       "id": "magnesium",
@@ -212,8 +241,12 @@
       "germany_bfr_status": "non_binding_recommendation",
       "luxembourg_2026_binding": 562.5,
       "switzerland_vnem_note": "375 mg/day binding cap with laxative warning above 250 mg.",
-      "mandatory_warnings": ["Mild laxative effect possible at high supplemental doses."],
-      "in_xix_formula": false
+      "mandatory_warnings": [
+        "Mild laxative effect possible at high supplemental doses."
+      ],
+      "in_xix_formula": false,
+      "switzerland_vnem_binding": 375,
+      "is_mineral_elemental": true
     },
     {
       "id": "selenium",
@@ -232,7 +265,9 @@
       "luxembourg_2026_binding": 82.5,
       "switzerland_vnem_note": "165 ug/day binding cap (VNem, non-EU).",
       "mandatory_warnings": [],
-      "in_xix_formula": false
+      "in_xix_formula": false,
+      "switzerland_vnem_binding": 165,
+      "is_mineral_elemental": true
     },
     {
       "id": "iron",
@@ -250,8 +285,12 @@
       "germany_bfr_status": "non_binding_recommendation",
       "luxembourg_2026_binding": 28,
       "switzerland_vnem_note": "21 mg/day binding cap (VNem, non-EU).",
-      "mandatory_warnings": ["Not advised for people with iron-accumulation disorders (hemochromatosis, polycythemia). BfR advises medical consultation for men and postmenopausal women."],
-      "in_xix_formula": false
+      "mandatory_warnings": [
+        "Not advised for people with iron-accumulation disorders (hemochromatosis, polycythemia). BfR advises medical consultation for men and postmenopausal women."
+      ],
+      "in_xix_formula": false,
+      "switzerland_vnem_binding": 21,
+      "is_mineral_elemental": true
     }
   ],
   "primary_sources": [

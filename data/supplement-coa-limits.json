@@ -6,7 +6,7 @@
     "United States (FDA / USP <2232> / California Prop 65)",
     "Canada (Health Canada NHP)"
   ],
-  "last_verified_date": "2026-12-13",
+  "last_verified_date": "2026-12-14",
   "methodology_url": "https://xix.maison/en/dossiers/methodology",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "conversion_formula": "daily_exposure_ug = concentration_mg_per_kg * daily_serving_g (1 mg/kg = 1 ppm = 1 ug/g = 1000 ppb)",
@@ -199,5 +199,52 @@
         "salmonella": "absent in 25 g"
       }
     }
-  ]
+  ],
+  "version": "1.2.0",
+  "last_verified": "2026-12-14",
+  "calculator_thresholds": {
+    "lead": {
+      "eu_mg_kg": 3.0,
+      "usp_2232_ug_day": 5.0,
+      "prop65_madl_ug_day": 0.5,
+      "prop65_nsrl_ug_day": 15.0,
+      "health_canada_ug_kg_bw_day": 0.14,
+      "requires_speciation_check": false
+    },
+    "cadmium": {
+      "eu_mg_kg": 1.0,
+      "eu_seaweed_80pct_mg_kg": 3.0,
+      "usp_2232_ug_day": 5.0,
+      "prop65_madl_ug_day": 4.1,
+      "health_canada_ug_kg_bw_day": 0.09,
+      "requires_speciation_check": false
+    },
+    "mercury": {
+      "eu_mg_kg": 0.1,
+      "usp_2232_total_ug_day": 15.0,
+      "usp_2232_methyl_ug_day": 2.0,
+      "prop65_official_ug_day": null,
+      "prop65_settlement_ref_ug_day": 0.3,
+      "health_canada_total_ug_day": 20.0,
+      "health_canada_methyl_ug_day": 2.0,
+      "health_canada_total_ug_kg_bw_day": 0.29,
+      "health_canada_methyl_ug_kg_bw_day": 0.029,
+      "requires_speciation_check": true
+    },
+    "arsenic": {
+      "eu_mg_kg": null,
+      "usp_2232_inorganic_ug_day": 15.0,
+      "prop65_inorganic_nsrl_ug_day": 10.0,
+      "health_canada_total_ug_day": 10.0,
+      "health_canada_inorganic_ug_day": 2.1,
+      "health_canada_total_ug_kg_bw_day": 0.14,
+      "health_canada_inorganic_ug_kg_bw_day": 0.03,
+      "requires_speciation_check": true
+    }
+  },
+  "interactive_tool_urls": {
+    "fr": "https://xix.maison/fr/outils/calculateur-coa-metaux-lourds",
+    "en": "https://xix.maison/en/tools/coa-heavy-metals-calculator",
+    "de": "https://xix.maison/de/rechner/coa-schwermetalle-rechner"
+  }
 }

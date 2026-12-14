@@ -2,7 +2,7 @@
   "dataset_name": "EU Novel Food Regulatory Limits for Daily Nutraceuticals",
   "publisher": "XIX (https://xix.maison)",
   "jurisdiction": "European Union (Regulation (EU) 2015/2283 & Union List (EU) 2017/2470)",
-  "last_verified_date": "2026-12-13",
+  "last_verified_date": "2026-12-14",
   "methodology_url": "https://xix.maison/en/dossiers/methodology",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "source_urls": {
@@ -21,7 +21,17 @@
       "regulation_reference": "Implementing Regulations (EU) 2020/16 and (EU) 2022/1160",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2020/16/oj",
       "specification_constraint": "Synthetic beta-chloride form, purity >= 90%, water <= 2%",
-      "data_protection_status": "expired_2025-02-20"
+      "data_protection_status": "expired_2025-02-20",
+      "synonyms": [
+        "Niagen",
+        "NR",
+        "Nicotinamide riboside"
+      ],
+      "population_caps_mg": {
+        "adults": 300,
+        "pregnancy_lactation": 230
+      },
+      "grade_constraint_type": "chloride_salt_only"
     },
     {
       "substance": "Pyrroloquinoline quinone disodium salt (PQQ)",
@@ -32,7 +42,17 @@
       "regulation_reference": "Implementing Regulation (EU) 2018/1122",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2018/1122/oj",
       "specification_constraint": "Non-GMO Hyphomicrobium denitrificans fermentation, purity >= 99%",
-      "data_protection_status": "expired"
+      "data_protection_status": "expired",
+      "synonyms": [
+        "PQQ",
+        "Pyrroloquinoline quinone",
+        "MGCPQQ"
+      ],
+      "population_caps_mg": {
+        "adults": 20,
+        "pregnancy_lactation": 0
+      },
+      "grade_constraint_type": null
     },
     {
       "substance": "L-ergothioneine",
@@ -43,7 +63,17 @@
       "regulation_reference": "Implementing Decision (EU) 2017/1281 and Implementing Regulation (EU) 2018/462",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2018/462/oj",
       "specification_constraint": "Synthetic specification only; fermented grades excluded from this Union List entry",
-      "data_protection_status": "expired"
+      "data_protection_status": "expired",
+      "synonyms": [
+        "L-ergothioneine",
+        "Ergothioneine",
+        "Ergoneine"
+      ],
+      "population_caps_mg": {
+        "adults": 30,
+        "pregnancy_lactation": 0
+      },
+      "grade_constraint_type": "synthetic_only"
     },
     {
       "substance": "Astaxanthin-rich oleoresin from Haematococcus pluvialis",
@@ -54,7 +84,18 @@
       "regulation_reference": "Implementing Regulations (EU) 2023/1581 and (EU) 2024/1026",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2023/1581/oj",
       "specification_constraint": "Mandatory anti-stacking label statement for other astaxanthin ester supplements",
-      "data_protection_status": "open"
+      "data_protection_status": "open",
+      "synonyms": [
+        "Astaxanthin",
+        "AstaReal"
+      ],
+      "population_caps_mg": {
+        "above_14_years": 8,
+        "10_14_years": 5.7,
+        "3_10_years": 2.3,
+        "under_3_years": 0
+      },
+      "grade_constraint_type": null
     },
     {
       "substance": "Citicoline (CDP-choline)",
@@ -65,7 +106,17 @@
       "regulation_reference": "Implementing Decision 2014/423/EU",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/dec_impl/2014/423/oj",
       "specification_constraint": "Purity >= 98%",
-      "data_protection_status": "open"
+      "data_protection_status": "open",
+      "synonyms": [
+        "CDP-Choline",
+        "Cognizin",
+        "Citicoline"
+      ],
+      "population_caps_mg": {
+        "adults": 500,
+        "under_18_years": 0
+      },
+      "grade_constraint_type": null
     },
     {
       "substance": "Spermidine-rich wheat germ extract",
@@ -76,7 +127,16 @@
       "regulation_reference": "Union List (EU) 2017/2470 and Implementing Regulation (EU) 2020/443",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2020/443/oj",
       "specification_constraint": "Unfermented Triticum aestivum germ extract (0.8-2.4 mg/g spermidine)",
-      "data_protection_status": "open"
+      "data_protection_status": "open",
+      "synonyms": [
+        "Spermidine",
+        "Spermidine-rich wheat germ extract"
+      ],
+      "population_caps_mg": {
+        "adults": 6,
+        "pregnancy_lactation": 0
+      },
+      "grade_constraint_type": null
     },
     {
       "substance": "Trans-resveratrol",
@@ -87,7 +147,15 @@
       "regulation_reference": "Decision (EU) 2016/1190, Regulations (EU) 2021/51 and (EU) 2022/672",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2021/51/oj",
       "specification_constraint": "Purity >= 98%",
-      "data_protection_status": "open"
+      "data_protection_status": "open",
+      "synonyms": [
+        "Resveratrol",
+        "Trans-resveratrol"
+      ],
+      "population_caps_mg": {
+        "adults": 150
+      },
+      "grade_constraint_type": null
     },
     {
       "substance": "Magnesium L-threonate",
@@ -98,7 +166,16 @@
       "regulation_reference": "Implementing Regulation (EU) 2024/2694 and Regulation (EU) 2025/2225",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2694/oj",
       "specification_constraint": "Added to Directive 2002/46/EC Annex II from 2025-11-26; 7.2%-8.3% elemental magnesium",
-      "data_protection_status": "active_until_2029-11-07"
+      "data_protection_status": "active_until_2029-11-07",
+      "synonyms": [
+        "Magtein",
+        "Magnesium threonate"
+      ],
+      "population_caps_mg": {
+        "adults": 250,
+        "pregnancy_lactation": 0
+      },
+      "grade_constraint_type": null
     },
     {
       "substance": "Beta-nicotinamide mononucleotide (beta-NMN)",
@@ -109,7 +186,16 @@
       "regulation_reference": "EFSA Opinion May 2026; SCoPAFF vote 2026-09-25; OJ publication pending",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/reg/2015/2283/oj",
       "specification_constraint": "Draft reserves 5-year data protection exclusively to the original applicant; generic NMN remains unauthorised",
-      "data_protection_status": "pending_5_years_exclusive"
+      "data_protection_status": "pending_5_years_exclusive",
+      "synonyms": [
+        "NMN",
+        "Beta-NMN"
+      ],
+      "population_caps_mg": {
+        "adults": 300,
+        "pregnancy_lactation": 0
+      },
+      "grade_constraint_type": null
     },
     {
       "substance": "NAD+ (direct form)",
@@ -120,7 +206,12 @@
       "regulation_reference": "EU Novel Food Status Catalogue",
       "eur_lex_url": "https://food.ec.europa.eu/food-safety/novel-food/novel-food-status-catalogue_en",
       "specification_constraint": "Applies to food supplements only (distinct from other foods and NMN)",
-      "data_protection_status": "not_applicable"
+      "data_protection_status": "not_applicable",
+      "synonyms": [
+        "NAD+"
+      ],
+      "population_caps_mg": {},
+      "grade_constraint_type": null
     },
     {
       "substance": "Urolithin A",
@@ -131,7 +222,13 @@
       "regulation_reference": "Regulation (EU) 2015/2283",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/reg/2015/2283/oj",
       "specification_constraint": "US GRAS status does not confer EU authorisation",
-      "data_protection_status": "not_applicable"
+      "data_protection_status": "not_applicable",
+      "synonyms": [
+        "Urolithin A",
+        "Mitopure"
+      ],
+      "population_caps_mg": {},
+      "grade_constraint_type": null
     },
     {
       "substance": "Fisetin",
@@ -142,7 +239,12 @@
       "regulation_reference": "Regulation (EU) 2015/2283; RASFF 2026.4880",
       "eur_lex_url": "https://webgate.ec.europa.eu/rasff-window/screen/search",
       "specification_constraint": "Not listed on Union List (EU) 2017/2470",
-      "data_protection_status": "not_applicable"
+      "data_protection_status": "not_applicable",
+      "synonyms": [
+        "Fisetin"
+      ],
+      "population_caps_mg": {},
+      "grade_constraint_type": null
     },
     {
       "substance": "Nicotinamide riboside hydrogen malate (NR-HM) and NR > 300 mg/day",
@@ -153,7 +255,13 @@
       "regulation_reference": "Implementing Regulations (EU) 2020/16 and (EU) 2022/1160",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2022/1160/oj",
       "specification_constraint": "Alternative salt forms and dosages above 300 mg/day fall outside food supplement authorisation",
-      "data_protection_status": "not_applicable"
+      "data_protection_status": "not_applicable",
+      "synonyms": [
+        "NR-HM",
+        "Nicotinamide riboside hydrogen malate"
+      ],
+      "population_caps_mg": {},
+      "grade_constraint_type": null
     },
     {
       "substance": "Pterostilbene and fermented L-ergothioneine",
@@ -164,7 +272,15 @@
       "regulation_reference": "Regulation (EU) 2015/2283 and Union List (EU) 2017/2470",
       "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2017/2470/oj",
       "specification_constraint": "Not compliant for EU food supplements",
-      "data_protection_status": "not_applicable"
+      "data_protection_status": "not_applicable",
+      "synonyms": [
+        "Pterostilbene",
+        "Fermented L-ergothioneine"
+      ],
+      "population_caps_mg": {},
+      "grade_constraint_type": null
     }
-  ]
+  ],
+  "version": "1.2.0",
+  "last_verified": "2026-12-14"
 }

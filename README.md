@@ -23,6 +23,13 @@ Live canonical JSON endpoints served with CORS enabled (`Access-Control-Allow-Or
 - **Conflict-of-interest disclosure:** XIX is a commercial nutraceutical house in pre-launch and is not a public agency or legal advisory firm. These datasets include molecules absent from the XIX formula and link directly to primary regulatory texts so any figure can be audited independently.
 - **Report an error or Official Journal update:** open an issue in this repository or email `contact@xix.maison` with a link to the primary official source. No figure is altered silently; all changes are recorded in `CHANGELOG.md` and in the public revision log on `xix.maison`.
 
+## Interactive Open-Data Calculators
+
+Free, tracker-free tools that run directly from these datasets (no sign-up, calculations in the browser):
+
+- Hub: https://xix.maison/en/tools (FR: /fr/outils, DE: /de/rechner)
+- COA Heavy Metals Calculator (ppm to µg/day): https://xix.maison/en/tools/coa-heavy-metals-calculator
+
 ## License
 
 Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Attribution: `XIX (https://xix.maison)`.

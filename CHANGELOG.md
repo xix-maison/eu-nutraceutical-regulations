@@ -3,6 +3,13 @@
 All factual corrections and regulatory updates to these datasets are logged publicly with previous and revised values.
 Verification methodology: https://xix.maison/en/dossiers/methodology
 
+## [1.2.0] - 2026-12-14
+
+### Added
+- `data/supplement-coa-limits.json`: machine-readable `calculator_thresholds` object (EU 2023/915, USP 2232, Prop 65, Health Canada numeric thresholds plus speciation flags) and `interactive_tool_urls` for the COA heavy metals calculator. Dataset metadata now carries `version` and `last_verified`.
+- `data/eu-micronutrient-limits.json`: numeric `switzerland_vnem_binding` caps, `is_mineral_elemental` flags, `iu_per_unit` for vitamin D3 (40) and vitamin A (3.3333), BfR K1/K2 split for vitamin K; dataset bumped to `version` 1.2.0.
+- `data/eu-novel-food-limits.json`: per-molecule `synonyms`, `population_caps_mg` (adults, pregnancy/lactation, astaxanthin age tiers 2.3 / 5.7 / 8 mg) and `grade_constraint_type`; dataset bumped to `version` 1.2.0.
+
 ## [1.1.0] - 2026-12-14
 
 ### Added
