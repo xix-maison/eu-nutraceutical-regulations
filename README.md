@@ -2,6 +2,8 @@
 
 Structured, source-verified JSON datasets maintained by **XIX** ([xix.maison](https://xix.maison)), a French nutraceutical house rooted in Corrèze (department 19, France).
 
+Current release: **v1.3.0** (2026-12-14). Contact: `contact@xix.maison`.
+
 Every threshold is verified directly against primary texts (EUR-Lex Official Journal acts, ISO/IEC 17025, European Pharmacopoeia EDQM, USP <2232>, OEHHA California Prop 65, Health Canada).
 
 ## Datasets Included
