@@ -25,6 +25,7 @@ Live canonical JSON endpoints served with CORS enabled (`Access-Control-Allow-Or
 - Zenodo (version 1.3.0 DOI): https://doi.org/10.5281/zenodo.25227989
 - Hugging Face dataset: https://huggingface.co/datasets/xix-maison/eu-nutraceutical-regulations
 - Kaggle dataset: https://www.kaggle.com/datasets/xixmaison/eu-nutraceutical-regulatory-datasets
+- data.gouv.fr (organisation Maison XIX): https://www.data.gouv.fr/organizations/maison-xix
 
 ## Methodology, Conflict Disclosure, and Corrections
 
