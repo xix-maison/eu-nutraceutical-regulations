@@ -19,6 +19,13 @@ Live canonical JSON endpoints served with CORS enabled (`Access-Control-Allow-Or
 - `https://xix.maison/data/supplement-coa-limits.json`
 - `https://xix.maison/data/eu-micronutrient-limits.json`
 
+## Mirrors and Archive
+
+- Zenodo (concept DOI, all versions): https://doi.org/10.5281/zenodo.25227988
+- Zenodo (version 1.3.0 DOI): https://doi.org/10.5281/zenodo.25227989
+- Hugging Face dataset: https://huggingface.co/datasets/xix-maison/eu-nutraceutical-regulations
+- Kaggle dataset: https://www.kaggle.com/datasets/xixmaison/eu-nutraceutical-regulatory-datasets
+
 ## Methodology, Conflict Disclosure, and Corrections
 
 - **Verification protocol:** https://xix.maison/en/dossiers/methodology ([FR](https://xix.maison/fr/dossiers/methode) · [DE](https://xix.maison/de/dossiers/methodik))
