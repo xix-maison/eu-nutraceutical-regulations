@@ -2,7 +2,7 @@
   "dataset_name": "EU Novel Food Regulatory Limits for Daily Nutraceuticals",
   "publisher": "XIX (https://xix.maison)",
   "jurisdiction": "European Union (Regulation (EU) 2015/2283 & Union List (EU) 2017/2470)",
-  "last_verified_date": "2026-12-14",
+  "last_verified_date": "2026-12-17",
   "methodology_url": "https://xix.maison/en/dossiers/methodology",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "source_urls": {
@@ -180,13 +180,13 @@
     {
       "substance": "Beta-nicotinamide mononucleotide (beta-NMN)",
       "cas_number": "1094-61-7",
-      "eu_status": "pending_oj_publication",
-      "max_daily_dose_mg_adults": null,
-      "max_daily_dose_notes": "Not yet in force as of 2026-12-13; draft regulation sets 300 mg/day adults (excluding pregnant/lactating) after OJ publication + 20 days",
-      "regulation_reference": "EFSA Opinion May 2026; SCoPAFF vote 2026-09-25; OJ publication pending",
-      "eur_lex_url": "https://eur-lex.europa.eu/eli/reg/2015/2283/oj",
-      "specification_constraint": "Draft reserves 5-year data protection exclusively to the original applicant; generic NMN remains unauthorised",
-      "data_protection_status": "pending_5_years_exclusive",
+      "eu_status": "authorised",
+      "max_daily_dose_mg_adults": 300,
+      "max_daily_dose_notes": "300 mg/day adults, excluding pregnant and lactating women; not intended for children and adolescents",
+      "regulation_reference": "Implementing Regulation (EU) 2026/2732 of 14 December 2026 (OJ 15 December 2026, in force 4 January 2027)",
+      "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj",
+      "specification_constraint": "Purity >= 99%, water <= 1.0%. 5-year data protection granted exclusively to EffePharm (Shanghai) Ltd. from 4 January 2027 to 4 January 2032: only the authorised EffePharm grade is lawful in the EU; third-party generic beta-NMN remains unauthorised",
+      "data_protection_status": "active_until_2032-01-04",
       "synonyms": [
         "NMN",
         "Beta-NMN"
@@ -195,7 +195,10 @@
         "adults": 300,
         "pregnancy_lactation": 0
       },
-      "grade_constraint_type": null
+      "grade_constraint_type": null,
+      "uk_status": "under_assessment_fsa",
+      "us_status": "lawful_dietary_supplement_fda_2025-09-29",
+      "ch_status": "separate_swiss_authorisation_required"
     },
     {
       "substance": "NAD+ (direct form)",
@@ -282,7 +285,7 @@
     }
   ],
   "version": "1.3.0",
-  "last_verified": "2026-12-14",
+  "last_verified": "2026-12-17",
   "interactive_tool_urls": {
     "fr": "https://xix.maison/fr/outils/verificateur-novel-food-europe",
     "en": "https://xix.maison/en/tools/eu-novel-food-status-checker",
@@ -520,29 +523,34 @@
     },
     {
       "id": "beta-nmn",
-      "group": "other",
+      "group": "authorised",
       "name_fr": "β-NMN · Nicotinamide mononucléotide",
       "name_en": "β-NMN · Nicotinamide mononucleotide",
       "name_de": "β-NMN · Nicotinamidmononukleotid",
-      "eu_status": "pending_oj_publication",
-      "pending_draft_adult_max_mg": 300,
-      "pending_pregnancy_excluded": true,
-      "pending_data_protection_years": 5,
-      "milestones": "EFSA opinion 11 May 2026; PAFF vote 27/27 on 25 Sept 2026; OJ publication pending as of 14 Dec 2026",
+      "eu_status": "authorised",
+      "milestones": "EFSA opinion 11 May 2026; PAFF vote 27/27 on 25 September 2026; OJ publication 15 December 2026; in force 4 January 2027; data protection until 4 January 2032 (EffePharm (Shanghai) Ltd.)",
       "uk_fsa_status": "not_authorised_under_assessment",
-      "ch_osav_status": "not_authorised",
-      "regulation_reference": "Regulation (EU) 2015/2283; EFSA opinion May 2026; PAFF vote September 2026",
-      "eur_lex_url": "https://eur-lex.europa.eu/eli/reg/2015/2283/oj",
+      "ch_osav_status": "separate_swiss_authorisation_required",
+      "regulation_reference": "Implementing Regulation (EU) 2026/2732 (OJ 15 December 2026; in force 4 January 2027)",
+      "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj",
       "synonyms": [
         "NMN",
         "Beta-NMN",
         "β-NMN",
         "Nicotinamide mononucleotide"
       ],
-      "label_fr": "Projet : 300 mg/j pour les adultes, exclusion grossesse/allaitement et 5 ans d'exclusivité réservés au demandeur après publication.",
-      "label_en": "Draft: 300 mg/day for adults, pregnancy/lactation exclusion, and 5-year applicant exclusivity once published.",
-      "label_de": "Entwurf: 300 mg/Tag für Erwachsene, Ausschluss von Schwangerschaft/Stillzeit und 5 Jahre Datenschutz für den Antragsteller nach Veröffentlichung.",
-      "data_protection": "pending_5_years_exclusive"
+      "label_fr": "300 mg/j pour les adultes hors grossesse et allaitement ; pureté >= 99 %, eau <= 1,0 % ; exclusivité de 5 ans EffePharm (Shanghai) Ltd. jusqu'au 4 janvier 2032 : seul le grade autorisé est licite dans l'UE.",
+      "label_en": "300 mg/day for adults excluding pregnancy and lactation; purity >= 99%, water <= 1.0%; 5-year exclusivity EffePharm (Shanghai) Ltd. until 4 January 2032: only the authorised grade is lawful in the EU.",
+      "label_de": "300 mg/Tag für Erwachsene ohne Schwangere und Stillende; Reinheit >= 99 %, Wasser <= 1,0 %; 5 Jahre Exklusivität EffePharm (Shanghai) Ltd. bis 4. Januar 2032: nur der zugelassene Grad ist in der EU zulässig.",
+      "data_protection": "active_until_2032_01_04",
+      "adult_max_mg": 300,
+      "pregnancy_status": "excluded",
+      "pregnancy_max_mg": 0,
+      "child_all_mg": 0,
+      "grade_options": [
+        "effepharm_authorised",
+        "generic_unauthorised"
+      ]
     },
     {
       "id": "nad-plus",
@@ -622,6 +630,26 @@
       "label_fr": "Non autorisé dans les compléments alimentaires de l'UE.",
       "label_en": "Not authorised in EU food supplements.",
       "label_de": "In EU-Nahrungsergänzungsmitteln nicht zugelassen."
+    },
+    {
+      "id": "nr-hm",
+      "group": "other",
+      "name_fr": "Nicotinamide riboside hydrogène malate (NR-HM) et NR > 300 mg/j",
+      "name_en": "Nicotinamide riboside hydrogen malate (NR-HM) and NR > 300 mg/day",
+      "name_de": "Nicotinamid-Ribosid-Hydrogenmalat (NR-HM) und NR > 300 mg/Tag",
+      "eu_status": "not_authorised",
+      "adult_max_mg": null,
+      "uk_fsa_status": "not_authorised_under_assessment",
+      "ch_osav_status": "separate_swiss_rules",
+      "regulation_reference": "Implementing Regulations (EU) 2020/16 and (EU) 2022/1160",
+      "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2022/1160/oj",
+      "synonyms": [
+        "NR-HM",
+        "Nicotinamide riboside hydrogen malate"
+      ],
+      "label_fr": "Forme hydrogène malate et dosages supérieurs à 300 mg/j hors autorisation compléments alimentaires UE (seul le chlorure NR-Cl est autorisé jusqu'à 300 mg/j).",
+      "label_en": "Hydrogen malate form and doses above 300 mg/day fall outside the EU food supplement authorisation (only NR-Cl chloride is authorised up to 300 mg/day).",
+      "label_de": "Hydrogenmalat-Form und Dosierungen über 300 mg/Tag liegen ausserhalb der EU-Nahrungsergänzungszulassung (nur NR-Cl Chlorid ist bis 300 mg/Tag zugelassen)."
     }
   ]
 }

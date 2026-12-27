@@ -1,0 +1,975 @@
+{
+  "version": "1.3.0",
+  "license": "CC-BY-4.0",
+  "last_verified": "2026-12-27",
+  "publisher": "XIX (xix.maison)",
+  "title": "EU Nutraceutical Technical Pharmacopoeia",
+  "description": "Open JSON dataset of technical monographs by generic chemical substance and CAS Registry Number: official EU specifications, solid-state stability, HPLC COA testing requirements, human clinical trials registry, and cross-border regulatory status.",
+  "monographs": [
+    {
+      "id": "beta-nmn",
+      "status": "published",
+      "name": {
+        "fr": "Bêta-nicotinamide mononucléotide (β-NMN)",
+        "en": "Beta-nicotinamide mononucleotide (β-NMN)",
+        "de": "Beta-Nicotinamid-Mononucleotid (β-NMN)"
+      },
+      "cas": "1094-61-7",
+      "formula": "C11H15N2O8P",
+      "molar_mass_g_mol": 334.221,
+      "iupac_names": {
+        "fr": "[(2R,3S,4R,5R)-5-(3-carbamoylpyridin-1-ium-1-yl)-3,4-dihydroxyoxolan-2-yl]méthyl dihydrogène phosphate",
+        "en": "[(2R,3S,4R,5R)-5-(3-carbamoylpyridin-1-ium-1-yl)-3,4-dihydroxyoxolan-2-yl]methyl dihydrogen phosphate",
+        "de": "[(2R,3S,4R,5R)-5-(3-Carbamoylpyridin-1-ium-1-yl)-3,4-dihydroxyoxolan-2-yl]methyldihydrogenphosphat"
+      },
+      "eu_regulation": "(EU) 2026/2732",
+      "eu_max_daily_dose_mg": 300,
+      "equimolar_nicotinamide_mg": 109.7,
+      "data_protection_from": "2027-01-04",
+      "data_protection_until": "2032-01-04",
+      "data_protection_holder": "EffePharm (Shanghai) Ltd.",
+      "directive_2002_46_ec_annex_ii_amended": false,
+      "official_specifications": {
+        "reference": "Annex, Table 2, Commission Implementing Regulation (EU) 2026/2732",
+        "appearance": "Odorless, white to off-white crystalline powder, highly soluble in water",
+        "assay_dry_basis_percent": {
+          "min": 99.0,
+          "max": 102.0
+        },
+        "chemical_purity_min_percent": 99.0,
+        "specific_optical_rotation_deg": {
+          "min": -51,
+          "max": -49,
+          "solution": "~5% w/v aqueous solution"
+        },
+        "water_content_max_percent": 1.0,
+        "authorized_synthesis_route": "Chemical synthesis via reaction of nicotinamide riboside chloride with trimethyl phosphate and phosphorus oxychloride, followed by hydrolysis and purification",
+        "residual_solvents_and_reagents": {
+          "ethyl_acetate_max_mg_kg": 50,
+          "ethanol_max_mg_kg": 100,
+          "trimethyl_phosphate_max_mg_kg": 0.5,
+          "phosphorus_oxychloride_max_percent": 0.002
+        },
+        "heavy_metals": {
+          "arsenic_max_mg_kg": 0.05,
+          "lead_max_mg_kg_eu_2023_915": 3.0,
+          "cadmium_max_mg_kg_eu_2023_915": 1.0,
+          "mercury_max_mg_kg_eu_2023_915": 0.1,
+          "note": "Lead, cadmium, and mercury are not listed in Table 2 and remain governed by general caps under Regulation (EU) 2023/915."
+        },
+        "microbiological_criteria": {
+          "tamc_max_cfu_g": 1000,
+          "tymc_max_cfu_g": 100,
+          "coliforms_max_mpn_g": 0.92,
+          "salmonella": "not detected in 25 g",
+          "escherichia_coli": "not detected in 10 g",
+          "coagulase_positive_staphylococci": "not detected in 10 g"
+        }
+      },
+      "human_clinical_trials": [
+        {
+          "id": "irie-2020",
+          "reference": "Irie et al. (2020)",
+          "type": "single_arm",
+          "design": "Single-arm, non-randomized, open-label",
+          "sample_size": 10,
+          "population": "Healthy Japanese men",
+          "dose": "Single doses 100, 250, and 500 mg",
+          "duration": "5 h follow-up",
+          "nad_assay": "No NAD+ assay",
+          "primary_findings": "Dose-dependent rise in 2PY and 4PY metabolites; vital signs, ophthalmic exam, and sleep score unchanged",
+          "limitations": "No placebo, very small sample (n = 10), 5 h window only; acute safety study only"
+        },
+        {
+          "id": "yoshino-2021",
+          "reference": "Yoshino et al. (2021)",
+          "type": "randomized_controlled_trial",
+          "design": "Double-blind placebo RCT",
+          "registration": "NCT03151239",
+          "sample_size": 25,
+          "population": "Postmenopausal prediabetic women with overweight/obesity (13 NMN / 12 placebo)",
+          "dose": "250 mg/day",
+          "duration": "10 weeks",
+          "nad_assay": "PBMC and quadriceps muscle biopsy (referenced HPLC / reversed-phase methods)",
+          "primary_findings": "Basal PBMC NAD+ increased (0-240 min AUC +43%, p < 0.01); muscle NAD+ unchanged while 1-methyl-nicotinamide, 2PY, and 4PY rose; muscle insulin sensitivity (clamp) and AKT/mTOR signaling increased",
+          "limitations": "Small sample in a specific prediabetic cohort",
+          "declared_funding": "NIH funded, NMN supplied by Oriental Yeast; two authors disclose NMN patent links"
+        },
+        {
+          "id": "liao-2021",
+          "reference": "Liao et al. (2021)",
+          "type": "randomized_controlled_trial",
+          "design": "Double-blind RCT",
+          "registration": "ChiCTR2000035138",
+          "sample_size": 48,
+          "population": "Amateur runners (40 M, 8 F; 12 per arm)",
+          "dose": "300, 600, or 1,200 mg/day vs placebo",
+          "duration": "6 weeks (with training 5 to 6 times/week)",
+          "nad_assay": "No blood NAD assay reported",
+          "primary_findings": "Higher VO2 and power at first and second ventilatory thresholds at 600 and 1,200 mg; no difference in VO2max or peak power",
+          "limitations": "No blood NAD+ measurement; no VO2max gain and signals restricted to 600 to 1,200 mg (2 to 4 times the EU cap)",
+          "declared_funding": "Public grant funding (China), no COI declared"
+        },
+        {
+          "id": "kim-2022",
+          "reference": "Kim et al. (2022)",
+          "type": "randomized_controlled_trial",
+          "design": "Double-blind placebo RCT",
+          "sample_size": 108,
+          "population": "Older adults (>= 65 y, 4 arms of 27)",
+          "dose": "250 mg/day morning or afternoon",
+          "duration": "12 weeks",
+          "nad_assay": "No blood NAD+ assay reported",
+          "primary_findings": "Significant interactions for 5-STS and drowsiness, largest in the afternoon group (5-STS d = 0.72; drowsiness d = 0.64)",
+          "limitations": "No blood NAD+ measurement; timing-dependent results",
+          "declared_funding": "Mitsubishi Corporation Life Sciences (authors declare no COI)"
+        },
+        {
+          "id": "okabe-2022",
+          "reference": "Okabe et al. (2022)",
+          "type": "randomized_controlled_trial",
+          "design": "Double-blind placebo RCT",
+          "registration": "jRCTs041200034",
+          "sample_size": 30,
+          "population": "Healthy adults (15 NMN / 15 placebo)",
+          "dose": "250 mg/day",
+          "duration": "12 weeks",
+          "nad_assay": "Targeted whole-blood LC-MS/MS (Atlantis T3 column)",
+          "primary_findings": "Significant NAD+ and NAMN increases, no intact NMN detected; no adverse events",
+          "limitations": "Small sample (n = 30), metabolomic and safety focus",
+          "declared_funding": "Mitsubishi Corporation Life Sciences, four authors employed by the sponsor"
+        },
+        {
+          "id": "igarashi-2022",
+          "reference": "Igarashi et al. (2022)",
+          "type": "randomized_controlled_trial",
+          "design": "Double-blind placebo RCT",
+          "registration": "UMIN000036321",
+          "sample_size": 42,
+          "population": "Men >= 65 y randomized (21/21), 20 completed week 12",
+          "dose": "250 mg/day",
+          "duration": "12 weeks",
+          "nad_assay": "Whole-blood LC-MS/MS (n = 10 per group analyzed at week 12)",
+          "primary_findings": "Significant increases in NMN, NAD+, NR, and NAMN vs placebo; nominally significant signals in gait speed and left grip strength; body composition unchanged",
+          "limitations": "High attrition (22 of 42 excluded at week 12); functional findings described as preliminary",
+          "declared_funding": "Mitsubishi Corporation Life Sciences (three employees)"
+        },
+        {
+          "id": "fukamizu-2022",
+          "reference": "Fukamizu et al. (2022)",
+          "type": "randomized_controlled_trial",
+          "design": "Double-blind placebo RCT",
+          "registration": "UMIN000043084",
+          "sample_size": 31,
+          "population": "Healthy adults (20 to 65 y)",
+          "dose": "1,250 mg/day",
+          "duration": "4 weeks",
+          "nad_assay": "No NAD+ or metabolite assay (limitation declared by authors)",
+          "primary_findings": "Clinical chemistry, urine, and anthropometry remained within normal ranges, no serious adverse events",
+          "limitations": "Short duration (4 weeks), dose above 4 times the EU cap, safety only",
+          "declared_funding": "Mitsubishi Corporation Life Sciences (five employees)"
+        },
+        {
+          "id": "yi-2023",
+          "reference": "Yi et al. (2023)",
+          "type": "randomized_controlled_trial",
+          "design": "Multicenter double-blind RCT",
+          "registration": "NCT04823260 / CTRI/2021/03/032421",
+          "sample_size": 80,
+          "population": "Healthy adults (mean age 49.3 y)",
+          "dose": "300, 600, or 900 mg/day vs placebo",
+          "duration": "60 days",
+          "nad_assay": "Total NAD (NAD+ + NADH) in serum via colorimetric kit (MyBioSource MBS841786)",
+          "primary_findings": "NAD increased at days 30 and 60 (p <= 0.001); 6-min walk distance increased vs placebo (p < 0.01); HOMA-IR unchanged",
+          "limitations": "Serum colorimetric assay (not equivalent to whole-blood LC-MS/MS, as blood NAD+ is predominantly intracellular)",
+          "declared_funding": "Aba Chemicals and Abinopharm (three employees)"
+        },
+        {
+          "id": "pencina-2023a",
+          "reference": "Pencina et al. (2023a)",
+          "type": "randomized_controlled_trial",
+          "design": "RCT in overweight or obese adults",
+          "sample_size": 32,
+          "population": "Overweight or obese adults (55 to 80 y)",
+          "dose": "Crystalline MIB-626: 1,000 mg once or twice daily (1,000 or 2,000 mg/day total) vs placebo",
+          "duration": "14 days",
+          "nad_assay": "LC-MS/MS",
+          "primary_findings": "Day-14 blood NMN increased (1.7× and 3.7× AUClast vs placebo) with dose-dependent blood NAD rise; minimal unchanged NMN in urine",
+          "limitations": "High pharmacological doses (3.3 to 6.7 times the EU cap), 14-day duration",
+          "declared_funding": "Metro International Biotech (full COI disclosures behind paywall)"
+        },
+        {
+          "id": "pencina-2023b",
+          "reference": "Pencina et al. (2023b)",
+          "type": "randomized_controlled_trial",
+          "design": "2:1 randomized trial in overweight or obese adults",
+          "sample_size": 30,
+          "population": "Overweight or obese adults (>= 45 y)",
+          "dose": "Crystalline MIB-626: 1,000 mg twice daily (2,000 mg/day total) vs placebo",
+          "duration": "28 days",
+          "nad_assay": "Validated whole-blood LC-MS/MS (4% trichloroacetic acid, inter-assay CV < 8.7%) and 7 T muscle MRS",
+          "primary_findings": "Circulating NAD rose; weight -1.9 kg (p = 0.008), diastolic BP -7.01 mmHg (p = 0.034), LDL -18.73 mg/dL (p = 0.007); no difference in strength, fatigability, or aerobic capacity",
+          "limitations": "High pharmacological dose (6.7 times the EU cap), short duration (28 days)",
+          "declared_funding": "Metro International Biotech and Boston Pepper OAIC (Metro International Biotech employees, equity holders, and consultants disclosed)"
+        },
+        {
+          "id": "chen-2024-meta",
+          "reference": "Chen et al. (2024)",
+          "type": "meta_analysis",
+          "design": "Systematic review and meta-analysis of 8 RCTs",
+          "studies_included": 8,
+          "participants": 342,
+          "population": "Adults",
+          "dose_range": "250 to 2,000 mg/day",
+          "duration_range": "14 days to 12 weeks",
+          "primary_findings": "No statistically significant effect of NMN on fasting glucose, fasting insulin, HbA1c, HOMA-IR, or lipid profile",
+          "limitations": "Heterogeneous populations, doses, and short trials; confirms no established metabolic benefit"
+        },
+        {
+          "id": "zhang-2025-meta",
+          "reference": "Zhang et al. (2025)",
+          "type": "meta_analysis",
+          "design": "Systematic review and meta-analysis of 12 studies",
+          "studies_included": 12,
+          "participants": 513,
+          "scope": "Clinical trials published through 2024",
+          "primary_findings": "Significant elevation of blood NAD, while most clinically relevant outcomes showed no significant difference versus control",
+          "limitations": "Risk of bias rated \"some concerns\" in 7 studies and \"high\" in 5 studies (zero studies rated low risk overall)"
+        }
+      ],
+      "regulatory_status_cross_border": {
+        "eu": {
+          "status": "Authorized as a novel food under Implementing Regulation (EU) 2026/2732 of December 14, 2026 (published December 15, 2026, entry into force January 4, 2027)",
+          "conditions": "300 mg/day (equimolar to 109.7 mg/day nicotinamide); adults excluding pregnant and lactating women; mandatory OJ EN designation \"beta-nicotinamide mononucleotide (β-NMN)\" or \"beta-nicotinamide mononucleotide\" plus mandatory statement that supplements should be consumed by adults only, excluding pregnant and lactating women",
+          "critical_point": "Five-year data protection (Art. 26 EU 2015/2283) granted exclusively to EffePharm (Shanghai) Ltd. from January 4, 2027 to January 4, 2032: third-party generic grades remain non-compliant in the EU. The act amends only (EU) 2017/2470 and does not amend Annex II of Directive 2002/46/EC"
+        },
+        "fr": {
+          "status": "Directly applicable from January 4, 2027 under (EU) 2026/2732",
+          "conditions": "Same as EU framework (<= 300 mg/day, prior Compl'Alim notification with authorized supply documentation)",
+          "critical_point": "Notification requires documentary proof of sourcing from the data-protection holder or a licensed supply chain"
+        },
+        "de": {
+          "status": "Directly applicable from January 4, 2027 under (EU) 2026/2732",
+          "conditions": "Same as EU framework (<= 300 mg/day, prior BVL notification required)",
+          "critical_point": "Strict enforcement of Regulation (EC) 1924/2006: no β-NMN-specific health claim is authorized, and because (EU) 2026/2732 does not amend Annex II of Directive 2002/46/EC, niacin health claims cannot be attached automatically through this act"
+        },
+        "uk": {
+          "status": "Under assessment in Great Britain (not yet listed on the Great Britain authorized novel food register)",
+          "conditions": "Not lawfully marketable in Great Britain as an authorized novel food as of verification date (Northern Ireland follows EU novel food rules)",
+          "critical_point": "EU Implementing Regulation (EU) 2026/2732 does not apply in Great Britain post-Brexit"
+        },
+        "ch": {
+          "status": "Separate Swiss authorization required",
+          "conditions": "Swiss federal law provides no automatic recognition of EU Novel Food authorizations",
+          "critical_point": "Dedicated FSVO authorization remains mandatory prior to placing on the Swiss market"
+        },
+        "us": {
+          "status": "Confirmed lawful as a dietary supplement ingredient by the FDA on September 29, 2025",
+          "conditions": "Federal dietary supplement framework (DSHEA), with no single federal cap equivalent to the 300 mg/day EU limit",
+          "critical_point": "Commercial placement remains subject to applicable federal safety, labeling, and NDI notification requirements"
+        }
+      },
+      "urls": {
+        "fr": "https://xix.maison/fr/pharmacopee/beta-nmn",
+        "en": "https://xix.maison/en/pharmacopoeia/beta-nmn",
+        "de": "https://xix.maison/de/pharmakopoe/beta-nmn"
+      }
+    },
+    {
+      "id": "astaxanthin",
+      "status": "published",
+      "name": {
+        "fr": "Astaxanthine (Haematococcus pluvialis)",
+        "en": "Astaxanthin (Haematococcus pluvialis)",
+        "de": "Astaxanthin (Haematococcus pluvialis)"
+      },
+      "cas": "472-61-7",
+      "formula": "C40H52O4",
+      "molar_mass_g_mol": 596.852,
+      "monoisotopic_mass_g_mol": 596.38656,
+      "inchikey": "MQZIGYBFDRPAKN-UWFIBFSHSA-N",
+      "iupac_names": {
+        "fr": "(6S)-6-hydroxy-3-[(1E,3E,5E,7E,9E,11E,13E,15E,17E)-18-[(4S)-4-hydroxy-2,6,6-trimethyl-3-oxocyclohexen-1-yl]-3,7,12,16-tetramethyloctadeca-1,3,5,7,9,11,13,15,17-nonaenyl]-2,4,4-trimethylcyclohex-2-en-1-one",
+        "en": "(6S)-6-hydroxy-3-[(1E,3E,5E,7E,9E,11E,13E,15E,17E)-18-[(4S)-4-hydroxy-2,6,6-trimethyl-3-oxocyclohexen-1-yl]-3,7,12,16-tetramethyloctadeca-1,3,5,7,9,11,13,15,17-nonaenyl]-2,4,4-trimethylcyclohex-2-en-1-one",
+        "de": "(6S)-6-hydroxy-3-[(1E,3E,5E,7E,9E,11E,13E,15E,17E)-18-[(4S)-4-hydroxy-2,6,6-trimethyl-3-oxocyclohexen-1-yl]-3,7,12,16-tetramethyloctadeca-1,3,5,7,9,11,13,15,17-nonaenyl]-2,4,4-trimethylcyclohex-2-en-1-one"
+      },
+      "eu_regulations": [
+        "(EU) 2023/1581",
+        "(EU) 2024/1026"
+      ],
+      "efsa_adi_mg_kg_bw_day": 0.2,
+      "eu_max_daily_dose_mg_by_age": {
+        "under_3": 0,
+        "3_to_10": 2.3,
+        "10_to_14": 5.7,
+        "above_14": 8
+      },
+      "data_protection": false,
+      "official_specifications": {
+        "reference": "Annex, Table 2, Commission Implementing Regulation (EU) 2024/1026",
+        "description": "Astaxanthin is a carotenoid produced by Haematococcus pluvialis algae. Production methods for the growth of the algae are variable; using \"closed\" systems exposed to sunlight or strictly controlled illuminated light alternatively open ponds may be used. The algal cells are harvested and dried; the oleoresin is extracted using either super critical CO2 or a solvent (ethyl acetate). The Astaxanthin is diluted and standardized to 2,5 %, 5,0 %, 7,0 %, 10 %, 15 % or 20 % using olive oil, safflower oil, Sunflower oil or MCT (Medium Chain Triglycerides).",
+        "composition_percent": {
+          "fat": {
+            "min": 42.2,
+            "max": 99
+          },
+          "protein_max": 4.4,
+          "carbohydrate_max": 52.8,
+          "fibre_max": 1.0,
+          "ash_max": 4.2
+        },
+        "carotenoids_percent_w_w": {
+          "total_astaxanthins": {
+            "min": 2.9,
+            "max": 11.1
+          },
+          "9_cis_astaxanthin": {
+            "min": 0.3,
+            "max": 30.0
+          },
+          "13_cis_astaxanthin": {
+            "min": 0.2,
+            "max": 7.0
+          },
+          "astaxanthin_monoesters": {
+            "min": 66.7,
+            "max": 91.5
+          },
+          "astaxanthin_diesters": {
+            "min": 0.16,
+            "max": 32.5
+          },
+          "beta_carotene": {
+            "min": 0.01,
+            "max": 0.3
+          },
+          "lutein_max": 1.8,
+          "canthaxanthin_max": 1.3
+        },
+        "microbiological_criteria": {
+          "total_aerobic_bacteria_max_cfu_g": 3000,
+          "yeast_and_moulds_max_cfu_g": 100,
+          "coliforms_max_cfu_g": 10,
+          "escherichia_coli": "negative",
+          "salmonella": "negative",
+          "staphylococcus": "negative"
+        },
+        "not_specified_in_table_2": [
+          "water/moisture",
+          "residual solvents",
+          "heavy metals (governed by Regulation (EU) 2023/915)",
+          "free astaxanthin form",
+          "chiral (3S,3'S) purity"
+        ]
+      },
+      "human_clinical_trials": [
+        {
+          "id": "osterlie-2000",
+          "reference": "Østerlie et al. (2000)",
+          "type": "pharmacokinetic",
+          "pmid": 11120445,
+          "doi": "10.1016/s0955-2863(00)00104-2",
+          "design": "Single-dose pharmacokinetic study",
+          "sample_size": 3,
+          "population": "Men (37 to 43 y)",
+          "dose": "Single 100 mg dose (1:2:1 mixture: 74% all-E, 9% 9Z, 17% 13Z) with meal",
+          "duration": "72 h follow-up",
+          "primary_findings": "Cmax 1.3 ± 0.1 mg/L, Tmax 6.7 ± 1.2 h, t1/2 21 ± 11 h; lipoprotein split VLDL/chylomicrons 36 to 64%, LDL 29%, HDL 24%; selective 13Z accumulation",
+          "limitations": "Minimal sample (n = 3), massive single dose (12.5 times the EU cap), synthetic 1:2:1 mixture",
+          "declared_funding": "Not accessible"
+        },
+        {
+          "id": "mercke-odeberg-2003",
+          "reference": "Mercke Odeberg et al. (2003)",
+          "type": "pharmacokinetic",
+          "pmid": 12885395,
+          "doi": "10.1016/s0928-0987(03)00135-0",
+          "design": "Open parallel PK study",
+          "sample_size": 32,
+          "population": "Healthy men",
+          "dose": "Single 40 mg dose taken 15 min after breakfast (~15 g fat); 3 lipid formulations vs control",
+          "duration": "Single dose",
+          "primary_findings": "Oral bioavailability increased 1.7- to 3.7-fold vs commercial control; t1/2 = 15.9 ± 5.3 h; peak gain with polysorbate 80 formulation",
+          "limitations": "Fed-state protocol, single dose 5 times the EU cap, male subjects only, relies on polysorbate 80",
+          "declared_funding": "Not accessible"
+        },
+        {
+          "id": "okada-2009",
+          "reference": "Okada et al. (2009)",
+          "type": "pharmacokinetic",
+          "pmid": 19734684,
+          "doi": "10.1271/bbb.90078",
+          "design": "Parallel PK study",
+          "sample_size": 20,
+          "population": "7 pre-meal, 6 non-smokers and 7 smokers post-meal",
+          "dose": "Single 48 mg dose (12 softgels with 936 mg olive oil) 2 h before vs 10 min after meal (21 g fat)",
+          "duration": "168 h follow-up",
+          "primary_findings": "AUC(0-168): 2,968 ± 959 pre-meal vs 7,219 ± 3,118 µg·h/L post-meal (~2.4×); post-meal t1/2 30.5 ± 12.9 h (non-smokers) vs 18.5 ± 11.0 h (smokers, p < 0.05)",
+          "limitations": "Small arms, single dose 6 times the EU cap",
+          "declared_funding": "Authors and ethics committee affiliated with Yamaha Motor (extract supplier)"
+        },
+        {
+          "id": "park-2010",
+          "reference": "Park et al. (2010)",
+          "type": "randomized_controlled_trial",
+          "pmid": 20205737,
+          "doi": "10.1186/1743-7075-7-18",
+          "design": "Double-blind placebo RCT",
+          "sample_size": 42,
+          "population": "Healthy young Korean women (14 per arm, mean age 21.5 y)",
+          "dose": "0, 2, or 8 mg/day",
+          "duration": "8 weeks (morning softgel)",
+          "primary_findings": "8-OHdG lowered at week 4 at 2 mg (no additional effect at 8 mg); CRP reduced at week 8 at 2 mg; lipid peroxidation unchanged; lymphoproliferation and NK activity stimulated; IFN-γ and IL-6 increased at week 8 at 8 mg",
+          "limitations": "Small sample, very young all-female cohort",
+          "declared_funding": "Washington Technology Center and La Haye Labs (authors declare no competing interests)"
+        },
+        {
+          "id": "yoshida-2010",
+          "reference": "Yoshida et al. (2010)",
+          "type": "randomized_controlled_trial",
+          "pmid": 19892350,
+          "doi": "10.1016/j.atherosclerosis.2009.10.012",
+          "design": "Placebo-controlled RCT",
+          "sample_size": 61,
+          "population": "Non-obese adults (25 to 60 y) with mild hyperlipidemia (TG 120 to 200 mg/dL)",
+          "dose": "0, 6, 12, or 18 mg/day",
+          "duration": "12 weeks",
+          "primary_findings": "Triglycerides lowered and adiponectin increased at 12 and 18 mg/day; HDL-C increased at 6 and 12 mg/day; BMI and LDL-C unchanged",
+          "limitations": "Triglyceride and adiponectin effects restricted to 12 and 18 mg/day (1.5 to 2.25 times the 8 mg/day EU cap)",
+          "declared_funding": "Not accessible"
+        },
+        {
+          "id": "katagiri-2012",
+          "reference": "Katagiri et al. (2012)",
+          "type": "randomized_controlled_trial",
+          "pmid": 22962526,
+          "doi": "10.3164/jcbn.d-11-00017",
+          "design": "Double-blind placebo RCT",
+          "sample_size": 96,
+          "population": "Adults randomized (89 analyzed: 31 / 29 / 29; mean age 55.7 y)",
+          "dose": "6 or 12 mg/day after a meal",
+          "duration": "12 weeks",
+          "primary_findings": "Within-group CogHealth change at 12 mg/day and earlier Groton shift, but no statistically significant difference established between extract and placebo; no adverse events",
+          "limitations": "No between-group superiority on primary outcome (authors note insufficient sample size); 12 mg exceeds EU cap",
+          "declared_funding": "Yamaha Motor (two affiliated authors)"
+        },
+        {
+          "id": "tominaga-2017",
+          "reference": "Tominaga et al. (2017)",
+          "type": "randomized_controlled_trial",
+          "pmid": 28751807,
+          "doi": "10.3164/jcbn.17-35",
+          "design": "Double-blind placebo RCT",
+          "registration": "UMIN000018550",
+          "sample_size": 65,
+          "population": "Healthy women randomized (59 analyzed)",
+          "dose": "6 or 12 mg/day",
+          "duration": "16 weeks",
+          "primary_findings": "Within-group worsening of wrinkles and skin moisture in placebo vs stability under astaxanthin; IL-1α unchanged at 12 mg; no significant between-group difference at weeks 0, 8, and 16",
+          "limitations": "No between-group significance versus placebo; 12 mg arm above EU cap",
+          "declared_funding": "Fuji Chemical Industries (sponsor)"
+        },
+        {
+          "id": "ito-2018",
+          "reference": "Ito et al. (2018)",
+          "type": "randomized_controlled_trial",
+          "pmid": 29941810,
+          "doi": "10.3390/nu10070817",
+          "design": "Double-blind placebo RCT",
+          "sample_size": 23,
+          "population": "Healthy Japanese adults randomized (22 analyzed per protocol, 11/11)",
+          "dose": "4 mg/day",
+          "duration": "9 weeks of supplementation (10-week study)",
+          "primary_findings": "Minimal erythema dose (MED) increased and UV-induced skin moisture loss reduced versus placebo",
+          "limitations": "Very small sample (n = 22), fed vs fasted intake not reported, dietary intake unmeasured",
+          "declared_funding": "FUJIFILM Corporation (sponsor; three authors employed)"
+        },
+        {
+          "id": "sekikawa-2023",
+          "reference": "Sekikawa et al. (2023)",
+          "type": "randomized_controlled_trial",
+          "pmid": 36777084,
+          "doi": "10.3164/jcbn.22-65",
+          "design": "Double-blind placebo RCT",
+          "registration": "UMIN000043089",
+          "sample_size": 60,
+          "population": "Healthy adults randomized (59 analyzed: 29/30)",
+          "dose": "9 mg/day",
+          "duration": "6 weeks (with or after breakfast)",
+          "primary_findings": "No significant difference across the full cohort, functional visual acuity, or pupillary constriction; corrected visual acuity of the dominant eye after screen work better preserved only in the >= 40 y subgroup (n = 12 vs 10, p < 0.05)",
+          "limitations": "Dose above EU cap (9 vs 8 mg/day), positive signal limited to a small subgroup (n = 22)",
+          "declared_funding": "BGG Japan (three supplier employees, one author received fees)"
+        },
+        {
+          "id": "xia-2020-meta",
+          "reference": "Xia et al. (2020)",
+          "type": "meta_analysis",
+          "pmid": 32755613,
+          "doi": "10.1016/j.phrs.2020.105113",
+          "design": "Meta-analysis of 14 published RCTs",
+          "studies_included": 14,
+          "sample_size": null,
+          "sample_note": "Total n not stated in abstract",
+          "dose_range": "Randomized trials published through 2020",
+          "primary_findings": "No effect on fasting glucose, HbA1c, total cholesterol, LDL-C, triglycerides, BMI, body weight, or blood pressure; HDL-C +1.473 mg/dL (p = 0.012); CRP reduced only at >= 12 weeks and > 12 mg/day",
+          "limitations": "CRP signal restricted to doses above 12 mg/day (beyond EU cap); COI and risk of bias not accessible in open text",
+          "declared_funding": "Special Research Fund of National Metabolic Center"
+        },
+        {
+          "id": "ma-2022-meta",
+          "reference": "Ma et al. (2022)",
+          "type": "meta_analysis",
+          "pmid": 35091276,
+          "doi": "10.1016/j.nutres.2021.09.005",
+          "design": "Systematic review and meta-analysis of 12 RCTs",
+          "studies_included": 12,
+          "sample_size": 380,
+          "population": "Adults (randomized trials published through 2021)",
+          "dose_range": "Randomized trials published through 2021",
+          "primary_findings": "Malondialdehyde reduced (MDA, SMD -0.95, p = 0.01) and IL-6 lowered in type 2 diabetes (-0.70 pg/mL, p = 0.02); CRP and TNF-α non-significant",
+          "limitations": "Signals largely concentrated in type 2 diabetes cohorts; risk-of-bias assessment not accessible in abstract",
+          "declared_funding": "Qingdao University (DC1900009730, DC1900009731)"
+        },
+        {
+          "id": "leung-2022-meta",
+          "reference": "Leung et al. (2022)",
+          "type": "meta_analysis",
+          "pmid": 35631193,
+          "doi": "10.3390/nu14102050",
+          "design": "Systematic review and meta-analysis of 7 studies (17 arms)",
+          "studies_included": 7,
+          "sample_size": 321,
+          "population": "Adults at risk of metabolic syndrome",
+          "dose_range": "0.16 to 20 mg/day",
+          "primary_findings": "PEDro scores 8 to 10; marginal effects on total cholesterol and systolic BP, significant LDL-C attenuation (diverging from Xia 2020 in broader cohorts)",
+          "limitations": "Doses up to 20 mg/day (2.5 times the EU cap); authors conclude robust trials are still needed",
+          "declared_funding": "No external funding and no COI declared"
+        }
+      ],
+      "regulatory_status_cross_border": {
+        "eu": {
+          "status": "Authorized without data protection as a novel food (consolidated Union List EU 2017/2470, amended by EU 2023/1581 for conditions of use and EU 2024/1026 for specifications)",
+          "conditions": "Pure astaxanthin ceilings: 2.3 mg/day (3 to < 10 y), 5.7 mg/day (10 to < 14 y), 8 mg/day (> 14 y); excluded under 3 y. Mandatory EN designation: \"Astaxanthin rich oleoresin from Haematococcus pluvialis algae\". Mandatory warning statements: not to be consumed if other food supplements containing astaxanthin esters are consumed on the same day, plus age-group exclusions (< 3 y always required, plus < 10 y or < 14 y depending on dose tier)",
+          "critical_point": "The 2.3 and 5.7 mg/day ceilings were set by (EU) 2023/1581 based on the 2020 EFSA ADI (0.2 mg/kg bw/day) and background dietary exposure. No statutory exclusion for pregnant or lactating women appears in (EU) 2023/1581 (standard medical precaution applies). No EFSA health claim is authorized"
+        },
+        "fr": {
+          "status": "Directly applicable under Regulations (EU) 2023/1581 and (EU) 2024/1026",
+          "conditions": "Same as EU framework (<= 8 mg/day pure astaxanthin > 14 y, prior Compl'Alim notification with anti-stacking and age statements)",
+          "critical_point": "Quantities must be declared strictly as pure astaxanthin mass using the official astaxanthin esters warning"
+        },
+        "de": {
+          "status": "Directly applicable under Regulations (EU) 2023/1581 and (EU) 2024/1026",
+          "conditions": "Same as EU framework (prior BVL notification required)",
+          "critical_point": "Strict enforcement of Regulation (EC) 1924/2006: no skin, eye, antioxidant, or metabolic health claim is authorized for astaxanthin"
+        },
+        "uk": {
+          "status": "Authorized on the Great Britain assimilated novel food list (Northern Ireland follows EU rules)",
+          "conditions": "Assimilated pre-Brexit EU authorization; post-Brexit Regulations (EU) 2023/1581 and (EU) 2024/1026 do not automatically apply in Great Britain",
+          "critical_point": "Verify exact Great Britain conditions separately with the FSA"
+        },
+        "ch": {
+          "status": "Separate Swiss federal framework",
+          "conditions": "Swiss law under FSVO oversight without automatic transposition of EU amending acts",
+          "critical_point": "Prior verification against Swiss federal limits and specifications remains required"
+        },
+        "us": {
+          "status": "Marketed in dietary supplements under DSHEA",
+          "conditions": "Eighteen verified FDA NDI notifications for H. pluvialis (from NDI 52 in 1999 to NDI 1384 in 2025) and two GRAS notices closed with no questions for food uses (GRN 294 and GRN 580, noting potential color additive requirements)",
+          "critical_point": "A 75-day NDI notification is neither premarket approval nor GRAS status; no single federal cap matches the 8 mg/day EU ceiling",
+          "ndi_notifications": [
+            { "ndi": "NDI 52", "year": 1999, "substance": "Haematococcus pluvialis algae" },
+            { "ndi": "NDI 58", "year": 1999, "substance": "Haematococcus pluvialis algae" },
+            { "ndi": "NDI 75", "year": 2000, "substance": "Haematococcus pluvialis algae" },
+            { "ndi": "NDI 143", "year": 2002, "substance": "Astaxanthin extracted from Haematococcus pluvialis algae" },
+            { "ndi": "NDI 281", "year": 2004, "substance": "Astaxanthin extracted from Haematococcus pluvialis algae" },
+            { "ndi": "NDI 282", "year": 2004, "substance": "ZANTHINE extract Astaxanthin Complex (10% standardized) from Haematococcus pluvialis" },
+            { "ndi": "NDI 319", "year": 2005, "substance": "Astaxanthin in Haematococcus pluvialis algal biomass" },
+            { "ndi": "NDI 323", "year": 2005, "substance": "Zathin Extract Astaxanthin Complex from Haematococcus pluvialis" },
+            { "ndi": "NDI 417", "year": 2006, "substance": "AstaPure oleoresin derived from Haematococcus pluvialis" },
+            { "ndi": "NDI 466", "year": 2007, "substance": "AstaPure oleoresin containing 10% astaxanthin esters from Haematococcus pluvialis" },
+            { "ndi": "NDI 632", "year": 2010, "substance": "Astaxanthin-rich oil extract from Haematococcus pluvialis and palm oil (Puresta Oil 50, Puresta Oil 80)" },
+            { "ndi": "NDI 717", "year": 2011, "substance": "Haematococcus pluvialis extract containing astaxanthin esters" },
+            { "ndi": "NDI 742", "year": 2011, "substance": "Astaxanthin esters from Haematococcus pluvialis algae" },
+            { "ndi": "NDI 815", "year": 2013, "substance": "Astaxanthin esters from Haematococcus pluvialis (Calastin)" },
+            { "ndi": "NDI 884", "year": 2015, "substance": "Haematococcus pluvialis extract containing astaxanthin esters (AstaZine)" },
+            { "ndi": "NDI 943", "year": 2016, "substance": "Haematococcus pluvialis extract containing astaxanthin esters (AstaZine)" },
+            { "ndi": "NDI 957", "year": 2016, "substance": "AstaPure oleoresin containing 10% astaxanthin esters from Haematococcus pluvialis" },
+            { "ndi": "NDI 1384", "year": 2025, "substance": "Astaxanthin Esters from Haematococcus pluvialis (AstaLuxe)" }
+          ],
+          "gras_notices": [
+            "GRN 294",
+            "GRN 580"
+          ]
+        }
+      },
+      "urls": {
+        "fr": "https://xix.maison/fr/pharmacopee/astaxanthine",
+        "en": "https://xix.maison/en/pharmacopoeia/astaxanthin",
+        "de": "https://xix.maison/de/pharmakopoe/astaxanthin"
+      }
+    },
+    {
+      "id": "l-ergothioneine",
+      "status": "published",
+      "name": {
+        "fr": "L-Ergothionéine",
+        "en": "L-Ergothioneine",
+        "de": "L-Ergothionein"
+      },
+      "cas": "497-30-3",
+      "formula": "C9H15N3O2S",
+      "molar_mass_g_mol": 229.305,
+      "monoisotopic_mass_g_mol": 229.0885,
+      "inchikey": "SSISHJJTAXXQAX-ZETCQYMHSA-N",
+      "iupac_names": {
+        "fr": "(2S)-3-(2-Thioxo-2,3-dihydro-1H-imidazol-4-yl)-2-(trimethylammonio)-propanoate",
+        "en": "(2S)-3-(2-Thioxo-2,3-dihydro-1H-imidazol-4-yl)-2-(trimethylammonio)-propanoate",
+        "de": "(2S)-3-(2-Thioxo-2,3-dihydro-1H-imidazol-4-yl)-2-(trimethylammonio)-propanoate"
+      },
+      "eu_regulations": [
+        "(EU) 2017/1281",
+        "(EU) 2018/462"
+      ],
+      "eu_max_daily_dose_mg_by_group": {
+        "adults_excl_pregnancy_lactation": 30,
+        "children_above_3": 20,
+        "infants_young_children": 0,
+        "pregnancy_lactation": 0
+      },
+      "synthetic_only": true,
+      "data_protection": false,
+      "official_specifications": {
+        "reference": "Annex, Table 2 (Commission Implementing Decision (EU) 2017/1281; consolidated Annex (EU) 2017/2470)",
+        "chemical_name": "(2S)-3-(2-Thioxo-2,3-dihydro-1H-imidazol-4-yl)-2-(trimethylammonio)-propanoate",
+        "chemical_formula": "C9H15N3O2S",
+        "cas_no": "497-30-3",
+        "molecular_mass_da": 229.3,
+        "appearance": "White powder",
+        "optical_rotation": "[α]D >= (+) 122° (c = 1, H2O); literature reference [α]D = (+) 126.6°",
+        "chemical_purity": "HPLC >= 99.5% (Eur. Ph. 2.2.29); 1H-NMR >= 99.0%",
+        "identification": "Compliant with structure; C 47.14 ± 0.4%, H 6.59 ± 0.4%, N 18.32 ± 0.4%",
+        "total_residual_solvents": "Methanol, ethyl acetate, isopropanol, ethanol: total < 1,000 ppm (GC)",
+        "loss_on_drying": "< 0.5%",
+        "impurities": "< 0.8% (HPLC/GPC or 1H-NMR)",
+        "heavy_metals": {
+          "lead_max_ppm": 3,
+          "cadmium_max_ppm": 1,
+          "mercury_max_ppm": 0.1
+        },
+        "microbiological_criteria": {
+          "total_viable_aerobic_count_max_cfu_g": 1000,
+          "total_yeast_and_mould_count_max_cfu_g": 100,
+          "escherichia_coli": "absent in 1 g"
+        },
+        "process_note": "Synthetic route only; Table 2 does not describe the chemical synthesis pathway."
+      },
+      "human_clinical_trials": [
+        {
+          "id": "cheah-2017",
+          "reference": "Cheah et al. (2017)",
+          "type": "randomized_controlled_trial",
+          "pmid": 27488221,
+          "doi": "10.1089/ars.2016.6778",
+          "design": "Double-blind placebo RCT (pharmacokinetic), 47 enrolled, 45 analyzed (15 / 15 / 15)",
+          "sample_size": 45,
+          "population": "Healthy men (21 to 35 y)",
+          "dose": "5 or 25 mg/day",
+          "duration": "7 days, then 4-week follow-up (days 1 to 35)",
+          "primary_findings": "LC-MS/MS: rapid uptake, urinary excretion < 4%, whole-blood plateau around days 28 to 35; non-significant downward trends in 8-OHdG, 8-iso-PGF2α, protein carbonyls, and CRP (only urinary allantoin fell at day 35 in the 5 mg arm)",
+          "limitations": "Young men only, short 7-day dosing, no significant effect on major oxidative or inflammatory biomarkers",
+          "declared_funding": "NMRC Singapore; capsules supplied by Tetrahedron (no competing financial interests declared)"
+        },
+        {
+          "id": "smith-2020",
+          "reference": "Smith et al. (2020)",
+          "type": "prospective_cohort",
+          "pmid": 31672783,
+          "doi": "10.1136/heartjnl-2019-315485",
+          "design": "Prospective observational cohort (Malmö Diet and Cancer)",
+          "sample_size": 3236,
+          "population": "Adults free of cardiovascular disease and diabetes at baseline",
+          "dose": "Baseline LC-MS of 112 plasma metabolites",
+          "duration": "Median 21.4-year follow-up (603 cardiovascular events, 843 deaths)",
+          "primary_findings": "Higher plasma ergothioneine associated with lower coronary artery disease risk (HR 0.85 per SD, p = 0.01), cardiovascular mortality (HR 0.79, p = 0.002), and all-cause mortality (HR 0.86, p = 4×10^-5)",
+          "limitations": "Observational design only (no proof of causality); potential biomarker of overall dietary pattern",
+          "declared_funding": "Not accessible in abstract"
+        },
+        {
+          "id": "yau-2024",
+          "reference": "Yau et al. (2024)",
+          "type": "randomized_controlled_trial",
+          "pmid": 39544014,
+          "doi": "10.1177/13872877241291253",
+          "design": "Double-blind placebo pilot RCT (NCT03641404)",
+          "sample_size": 19,
+          "population": "Adults >= 60 y with mild cognitive impairment (MCI)",
+          "dose": "25 mg per dose, 3 times weekly (~10.7 mg/day average)",
+          "duration": "1 year",
+          "primary_findings": "Safety markers unchanged; higher Rey Auditory Verbal Learning Test scores and stabilization of plasma neurofilament light chain versus placebo",
+          "limitations": "Very small pilot sample (n = 19), unreplicated, MCI cohort not generalizable to healthy adults",
+          "declared_funding": "Public and foundation funding in Singapore; no COI declared"
+        },
+        {
+          "id": "guo-2026",
+          "reference": "Guo et al. (2026)",
+          "type": "randomized_controlled_trial",
+          "pmid": 43158158,
+          "doi": "10.1080/19390211.2026.2768189",
+          "design": "Double-blind placebo pilot RCT (1:1)",
+          "sample_size": 40,
+          "population": "Women (18 to 35 y) with primary dysmenorrhea",
+          "dose": "120 mg/day (four 30 mg capsules) vs placebo",
+          "duration": "3 menstrual cycles",
+          "primary_findings": "Peak VAS pain fell from 4.80 to 2.32 with L-ergothioneine vs 4.10 to 3.45 placebo (adjusted difference significant only at cycle 3: -1.29 points, p = 0.0055); no difference in IL-6, TNF-α, IL-1β, or PGF2α; no adverse events",
+          "limitations": "Pilot trial not powered for efficacy; 120 mg/day equals 4 times the 30 mg/day EU ceiling; specific indication",
+          "declared_funding": "Jiangsu Gene III Biotechnology (employer of most authors)"
+        }
+      ],
+      "regulatory_status_cross_border": {
+        "eu": {
+          "status": "Authorized as a novel food (Decision EU 2017/1281, Regulation EU 2018/462, consolidated Union List EU 2017/2470); no active data protection clause under Article 26 of (EU) 2015/2283",
+          "conditions": "Food supplements: 30 mg/day for the general population excluding pregnant and lactating women; 20 mg/day for children older than 3 years (infants and young children excluded). Mandatory EN designation: \"L-ergothioneine\". Also permitted in select conventional foods (beverages 0.025 g/kg, fresh dairy 0.040 g/kg, cereal bars 0.2 g/kg, chocolate 0.25 g/kg)",
+          "critical_point": "The consolidated entry covers synthetic L-ergothioneine meeting Table 2 specifications exclusively: fermented grades marketed outside the EU are not covered by this authorization. No EFSA health claim is authorized"
+        },
+        "fr": {
+          "status": "Directly applicable under (EU) 2017/1281 and (EU) 2018/462",
+          "conditions": "Same as EU framework (<= 30 mg/day adults excluding pregnancy/lactation, prior Compl'Alim notification with synthetic-grade documentation)",
+          "critical_point": "Confirm synthetic origin and specific optical rotation >= +122° prior to notification"
+        },
+        "de": {
+          "status": "Directly applicable under (EU) 2017/1281 and (EU) 2018/462",
+          "conditions": "Same as EU framework (prior BVL notification required)",
+          "critical_point": "Strict enforcement of Regulation (EC) 1924/2006: no longevity, antioxidant, or cognitive health claim is authorized for L-ergothioneine"
+        },
+        "uk": {
+          "status": "Authorized on the Great Britain assimilated novel food list (Northern Ireland follows EU rules)",
+          "conditions": "Retained pre-Brexit EU authorization (synthetic specification, same reference ceilings)",
+          "critical_point": "Verify exact Great Britain conditions with the FSA"
+        },
+        "ch": {
+          "status": "Separate Swiss federal framework",
+          "conditions": "Swiss food law under FSVO oversight without automatic transposition of all EU extensions",
+          "critical_point": "Prior verification with FSVO remains required before placing on the Swiss market"
+        },
+        "us": {
+          "status": "Marketed in dietary supplements under DSHEA and in foods under GRAS notices",
+          "conditions": "Verified NDI 823 (synthetic, FDA response April 28, 2014) and three GRAS notices closed with no questions (GRN 734 in 2018; GRN 1191 in 2025 and GRN 1270 in 2026 for E. coli fermented grades)",
+          "critical_point": "Transatlantic compliance gap: fermented grades covered by US GRAS (GRN 1191 or 1270) remain non-compliant under the EU synthetic authorization",
+          "ndi_notifications": [
+            "NDI 823"
+          ],
+          "gras_notices": [
+            "GRN 734",
+            "GRN 1191",
+            "GRN 1270"
+          ]
+        }
+      },
+      "urls": {
+        "fr": "https://xix.maison/fr/pharmacopee/l-ergothioneine",
+        "en": "https://xix.maison/en/pharmacopoeia/l-ergothioneine",
+        "de": "https://xix.maison/de/pharmakopoe/l-ergothionein"
+      }
+    },
+    {
+      "id": "pqq",
+      "status": "published",
+      "name": {
+        "fr": "Sel disodique de PQQ",
+        "en": "PQQ Disodium Salt",
+        "de": "PQQ-Dinatriumsalz"
+      },
+      "cas": "122628-50-6",
+      "formula": "C14H4N2Na2O8",
+      "molar_mass_g_mol": 374.17,
+      "monoisotopic_mass_g_mol": 373.9763,
+      "inchikey": "UFVBOGYDCJNLPM-UHFFFAOYSA-L",
+      "iupac_names": {
+        "fr": "disodium 9-carboxy-4,5-dioxo-1H-pyrrolo[5,4-f]quinoline-2,7-dicarboxylate",
+        "en": "disodium 9-carboxy-4,5-dioxo-1H-pyrrolo[5,4-f]quinoline-2,7-dicarboxylate",
+        "de": "Dinatrium-9-carboxy-4,5-dioxo-1H-pyrrolo[5,4-f]chinolin-2,7-dicarboxylat"
+      },
+      "free_acid_reference": {
+        "formula": "C14H6N2O8",
+        "molar_mass_g_mol": 330.21
+      },
+      "eu_regulations": [
+        "(EU) 2018/1122"
+      ],
+      "eu_max_daily_dose_mg": 20,
+      "population_scope": "adults_excluding_pregnancy_lactation",
+      "data_protection": false,
+      "data_protection_expired_on": "2023-09-02",
+      "official_specifications": {
+        "reference": "Annex, Table 2 (Commission Implementing Regulation (EU) 2018/1122; consolidated Annex (EU) 2017/2470)",
+        "official_designation_en": "Pyrroloquinoline quinone disodium salt",
+        "chemical_name": "disodium 9-carboxy-4,5-dioxo-1H-pyrrolo[5,4-f]quinoline-2,7-dicarboxylate",
+        "chemical_formula": "C14H4N2Na2O8",
+        "cas_no": "122628-50-6",
+        "molecular_mass_da": 374.17,
+        "appearance": "Reddish-brown powder",
+        "production_process": "Fermentation using the non-genetically modified bacterium Hyphomicrobium denitrificans strain CK-275",
+        "purity": ">= 99.0% (dry weight)",
+        "uv_absorbance_ratios": {
+          "A322_A259": 0.56,
+          "A322_A259_tolerance": 0.03,
+          "A233_A259": 0.9,
+          "A233_A259_tolerance": 0.09
+        },
+        "moisture_max_percent": 12.0,
+        "residual_ethanol_max_percent": 0.05,
+        "lead_max_mg_kg": 3,
+        "arsenic_max_mg_kg": 2,
+        "heavy_metals_note": "Cadmium and mercury are not listed in Table 2 and remain governed by general caps under Regulation (EU) 2023/915.",
+        "microbiological_criteria": {
+          "total_viable_cells_max_cfu_g": 300,
+          "molds_yeasts_max_cfu_g": 12,
+          "coliforms": "absent in 1 g",
+          "hyphomicrobium_denitrificans_max_cfu_g": 25
+        }
+      },
+      "human_clinical_trials": [
+        {
+          "id": "nakano-2012",
+          "reference": "Nakano et al. (2012)",
+          "type": "open_label_single_arm",
+          "pmid": null,
+          "doi": "10.31989/ffhd.v2i8.81",
+          "design": "Open-label single-arm study (no placebo)",
+          "sample_size": 17,
+          "population": "Adults",
+          "dose": "20 mg/day",
+          "duration": "8 weeks",
+          "primary_findings": "Favorable shifts across all six POMS-SF scales, quality of life, and sleep scores (OSA, PSQI), correlated with cortisol awakening response (R = -0.55)",
+          "limitations": "No placebo arm or blinding, very small sample (n = 17)",
+          "declared_funding": "Lead author affiliated with Mitsubishi Gas Chemical; funding not stated on publisher page"
+        },
+        {
+          "id": "harris-2013",
+          "reference": "Harris et al. (2013)",
+          "type": "crossover_study",
+          "pmid": 24231099,
+          "doi": "10.1016/j.jnutbio.2013.07.008",
+          "design": "Two-part crossover study",
+          "sample_size": 10,
+          "population": "Healthy adults (5 M, 5 F)",
+          "dose": "Single 0.2 mg/kg dose (48 h follow-up), then 0.3 mg/kg/day for 76 h",
+          "duration": "48 h and 76 h",
+          "primary_findings": "Antioxidant potential shift (TBAR/MDA) after single dose; lower CRP, IL-6, and urinary TMAO at 76 h with urinary metabolic changes; standard clinical indices unchanged",
+          "limitations": "Very small sample (n = 10), very short durations (48 h and 76 h), surrogate biomarkers",
+          "declared_funding": "Partly funded by Mitsubishi Gas and Chemical (PQQ supplier) and UC Davis; COI not accessible"
+        },
+        {
+          "id": "nakano-2015-cholesterol",
+          "reference": "Nakano et al. (2015)",
+          "type": "randomized_controlled_trial",
+          "pmid": 26226960,
+          "doi": "10.3177/jnsv.61.233",
+          "design": "Double-blind placebo RCT",
+          "sample_size": 29,
+          "population": "Healthy Japanese adults (40 to 57 y)",
+          "dose": "20 mg/day",
+          "duration": "12 weeks",
+          "primary_findings": "Triglycerides unchanged; marginal LDL-C decline overall (136.1 to 127.0 mg/dL); significant reduction versus placebo limited to the baseline LDL >= 140 mg/dL subgroup (n = 11)",
+          "limitations": "Small sample (n = 29), significant result restricted to an 11-subject subgroup",
+          "declared_funding": "Author affiliated with Mitsubishi Gas Chemical"
+        },
+        {
+          "id": "itoh-2016",
+          "reference": "Itoh et al. (2016)",
+          "type": "randomized_controlled_trial",
+          "pmid": 26782228,
+          "doi": "10.1007/978-1-4939-3023-4_40",
+          "design": "Double-blind placebo RCT",
+          "sample_size": 41,
+          "population": "Healthy older adults",
+          "dose": "20 mg/day (PQQ disodium salt)",
+          "duration": "12 weeks",
+          "primary_findings": "Lower Stroop interference ratio versus placebo; Touch M shift restricted to baseline score < 70 subgroup; NIRS suggestive of higher prefrontal blood flow; no adverse events",
+          "limitations": "Modest sample (n = 41), subgroup analysis",
+          "declared_funding": "Co-author employed by Mitsubishi Gas Chemical"
+        },
+        {
+          "id": "hwang-2020",
+          "reference": "Hwang et al. (2020)",
+          "type": "randomized_controlled_trial",
+          "pmid": 31860387,
+          "doi": "10.1080/07315724.2019.1705203",
+          "design": "Double-blind placebo RCT with supervised endurance training",
+          "sample_size": 23,
+          "population": "Untrained men",
+          "dose": "20 mg/day vs placebo",
+          "duration": "6 weeks",
+          "primary_findings": "No between-group difference in aerobic performance or body composition; muscle PGC-1α protein increased in the PQQ arm versus placebo (p < 0.05)",
+          "limitations": "Small sample (n = 23), untrained young men, 6 weeks, no measured functional performance gain",
+          "declared_funding": "Research grant from Nascent Health Sciences to Baylor University; COI not accessible"
+        },
+        {
+          "id": "tamakoshi-2023",
+          "reference": "Tamakoshi et al. (2023)",
+          "type": "randomized_controlled_trial",
+          "pmid": 36807425,
+          "doi": "10.1039/d2fo01515c",
+          "design": "Double-blind placebo RCT",
+          "sample_size": null,
+          "population": "Adults aged 20 to 65 y",
+          "dose": "20 mg/day",
+          "duration": "12 weeks",
+          "primary_findings": "Higher composite and verbal memory scores at 12 weeks; executive function and processing speed at 8 weeks in ages 20 to 40; complex and verbal memory at 12 weeks in ages 41 to 65",
+          "limitations": "Exact n and funding not accessible behind paywall",
+          "declared_funding": "Not accessible; three of five authors affiliated with Mitsubishi Gas Chemical"
+        }
+      ],
+      "regulatory_status_cross_border": {
+        "eu": {
+          "status": "Authorized as a novel food under Implementing Regulation (EU) 2018/1122 (authorized September 2, 2018); five-year data protection (Mitsubishi Gas Chemical) expired on September 2, 2023",
+          "conditions": "Food supplements intended for adults excluding pregnant and lactating women: 20 mg/day maximum (children excluded). Mandatory EN designation: \"Pyrroloquinoline quinone disodium salt\". Mandatory statement: \"This food supplement should be consumed by adults only excluding pregnant and lactating women\"",
+          "critical_point": "Data-protection expiry opens supply to any manufacturer strictly meeting non-GMO Hyphomicrobium denitrificans CK-275 fermentation and Table 2 specifications (purity >= 99.0% dry weight). No EFSA health claim is authorized"
+        },
+        "fr": {
+          "status": "Directly applicable under (EU) 2018/1122",
+          "conditions": "Same as EU framework (<= 20 mg/day adults excluding pregnancy/lactation, prior Compl'Alim notification with mandatory statement)",
+          "critical_point": "Verify non-GMO strain CK-275 and tight microbiological caps (<= 300 CFU/g)"
+        },
+        "de": {
+          "status": "Directly applicable under (EU) 2018/1122",
+          "conditions": "Same as EU framework (prior BVL notification required)",
+          "critical_point": "Strict enforcement of Regulation (EC) 1924/2006: no mitochondrial, cognitive, fatigue, or sleep health claim is authorized for PQQ"
+        },
+        "uk": {
+          "status": "Authorized on the Great Britain assimilated novel food list (Northern Ireland follows EU rules)",
+          "conditions": "Retained pre-Brexit authorization under (EU) 2018/1122 (20 mg/day adults excluding pregnancy/lactation)",
+          "critical_point": "Verify exact Great Britain conditions with the FSA"
+        },
+        "ch": {
+          "status": "Separate Swiss federal framework",
+          "conditions": "Swiss food law under FSVO oversight without automatic transposition of EU acts",
+          "critical_point": "Prior verification with FSVO remains required before placing on the Swiss market"
+        },
+        "us": {
+          "status": "Marketed in dietary supplements under DSHEA and in foods under GRAS notices",
+          "conditions": "Five verified NDI notifications (NDI 544 in 2008, NDI 805 in 2013, NDI 825 in 2014, NDI 996 and NDI 1013 in 2017) and four GRAS notices closed with no questions (GRN 625 and GRN 641 in 2016, GRN 694 in 2017, GRN 1118 in 2023)",
+          "critical_point": "No single federal cap equivalent to the 20 mg/day EU limit; an NDI notification does not constitute premarket approval",
+          "ndi_notifications": [
+            "NDI 544",
+            "NDI 805",
+            "NDI 825",
+            "NDI 996",
+            "NDI 1013"
+          ],
+          "gras_notices": [
+            "GRN 625",
+            "GRN 641",
+            "GRN 694",
+            "GRN 1118"
+          ]
+        }
+      },
+      "urls": {
+        "fr": "https://xix.maison/fr/pharmacopee/pqq",
+        "en": "https://xix.maison/en/pharmacopoeia/pqq",
+        "de": "https://xix.maison/de/pharmakopoe/pqq"
+      }
+    }
+  ]
+}

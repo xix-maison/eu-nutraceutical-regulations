@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
-  "title": "EU Nutraceutical Regulatory Datasets: Novel Foods, Heavy Metals COA Thresholds, and Micronutrient Maximum Levels",
-  "version": "1.3.0",
+  "title": "EU Nutraceutical Regulatory and Technical Pharmacopoeia Datasets",
+  "version": "1.4.0",
   "license": "cc-by-4.0",
   "creators": [
     {
@@ -9,7 +9,7 @@
       "affiliation": "XIX (xix.maison), Correze, France"
     }
   ],
-  "description": "Release v1.3.0 (verified 2026-12-14) publishes three machine-readable JSON datasets on European food supplement regulation, each threshold verified against primary texts: EUR-Lex Official Journal acts, EFSA, OEHHA California Proposition 65, USP, Health Canada, German BfR, French DGCCRF/DGAL and Luxembourg Legilux. Dataset 1 (eu-novel-food-limits.json, v1.3.0): EU Novel Food limits under Regulation (EU) 2015/2283 and Union List (EU) 2017/2470, with 13 unique molecules, grade variants, adult, pregnancy and child caps, data protection status, RASFF signals and UK/Swiss status. Dataset 2 (supplement-coa-limits.json, v1.2.0): Certificate of Analysis thresholds for heavy metals under Regulation (EU) 2023/915, USP 2232, California Proposition 65 and Health Canada, PAHs and PAs, MOAH 2027 caps under Regulation (EU) 2026/2695, and microbiological benchmarks. Dataset 3 (eu-micronutrient-limits.json, v1.2.0): 12 vitamins and minerals with EU NRV, EFSA tolerable upper intake levels (v11, August 2025), French DGCCRF/DGAL sanitary recommendations, German BfR Opinion 006/2024, Luxembourg 2026 binding caps and Swiss VNem notes. All figures are released under CC BY 4.0 with a public correction policy at https://xix.maison/en/dossiers/methodology. Three free interactive calculators built on these datasets are available at https://xix.maison/en/tools. Contact: contact@xix.maison.",
+  "description": "Release v1.4.0 (verified 2026-12-27) publishes four machine-readable JSON datasets on European food supplement regulation and technical substance monographs, each figure verified against primary texts: EUR-Lex Official Journal acts, EFSA, OEHHA California Proposition 65, USP, Health Canada, German BfR, French DGCCRF/DGAL and Luxembourg Legilux. Dataset 1 (eu-novel-food-limits.json, v1.3.0): EU Novel Food limits under Regulation (EU) 2015/2283 and Union List (EU) 2017/2470, with 14 unique molecules, grade variants, adult, pregnancy and child caps, data protection status, RASFF signals and UK/Swiss status. Dataset 2 (supplement-coa-limits.json, v1.2.0): Certificate of Analysis thresholds for heavy metals under Regulation (EU) 2023/915, USP 2232, California Proposition 65 and Health Canada, PAHs and PAs, MOAH 2027 caps under Regulation (EU) 2026/2695, and microbiological benchmarks. Dataset 3 (eu-micronutrient-limits.json, v1.2.0): 12 vitamins and minerals with EU NRV, EFSA tolerable upper intake levels (v11, August 2025), French DGCCRF/DGAL sanitary recommendations, German BfR Opinion 006/2024, Luxembourg 2026 binding caps and Swiss VNem notes. Dataset 4 (eu-nutraceutical-pharmacopoeia.json, v1.3.0): 4 technical substance monographs (beta-NMN CAS 1094-61-7, astaxanthin CAS 472-61-7, L-ergothioneine CAS 497-30-3, PQQ disodium salt CAS 122628-50-6) compiling Official Journal EU specifications, human clinical trial registries, COA metrology requirements and cross-border regulatory status (EU, FR, DE, UK, CH, US), documented at https://xix.maison/en/pharmacopoeia and complemented by the 30-term glossary at https://xix.maison/en/glossary. All figures are released under CC BY 4.0 with a public correction policy at https://xix.maison/en/dossiers/methodology. Three free interactive calculators built on these datasets are available at https://xix.maison/en/tools. Contact: contact@xix.maison.",
   "keywords": [
     "EU Novel Food",
     "Regulation (EU) 2015/2283",
@@ -19,7 +19,12 @@
     "California Proposition 65",
     "ISO/IEC 17025",
     "food supplements",
-    "open data"
+    "open data",
+    "technical pharmacopoeia",
+    "beta-nicotinamide mononucleotide",
+    "astaxanthin",
+    "L-ergothioneine",
+    "pyrroloquinoline quinone"
   ],
   "related_identifiers": [
     {
@@ -35,6 +40,16 @@
     {
       "identifier": "https://xix.maison/en/dossiers/methodology",
       "relation": "isDescribedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://xix.maison/en/pharmacopoeia",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://xix.maison/en/glossary",
+      "relation": "isSupplementedBy",
       "scheme": "url"
     }
   ]

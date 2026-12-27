@@ -3,6 +3,19 @@
 All factual corrections and regulatory updates to these datasets are logged publicly with previous and revised values.
 Verification methodology: https://xix.maison/en/dossiers/methodology
 
+## [1.4.0] - 2026-12-27
+
+### Added
+- `data/eu-nutraceutical-pharmacopoeia.json` (v1.3.0): 4 technical substance monographs (`beta-NMN` CAS 1094-61-7, `astaxanthin` CAS 472-61-7, `L-ergothioneine` CAS 497-30-3, `PQQ disodium salt` CAS 122628-50-6) compiling Official Journal EU specifications, human clinical trial registries, COA metrology requirements, and cross-border regulatory status (EU, FR, DE, UK, CH, US).
+
+### Changed
+- `data/eu-novel-food-limits.json` synced to v1.3.0 (including Commission Implementing Regulation (EU) 2026/2732 for `beta-NMN`, entry into force January 4, 2027, five-year data protection through January 4, 2032).
+
+## [1.3.0] - 2026-12-17
+
+### Changed
+- `data/eu-novel-food-limits.json`: beta-NMN (nicotinamide mononucleotide) moved from pending OJ publication to authorised under Implementing Regulation (EU) 2026/2732 of 14 December 2026 (OJ 15 December 2026, in force 4 January 2027): 300 mg/day for adults excluding pregnancy and lactation, purity >= 99%, water <= 1.0%, and five-year data protection granted exclusively to EffePharm (Shanghai) Ltd. until 4 January 2032 (only the authorised grade is lawful in the EU; third-party generics remain unauthorised). Added NR-HM as a separate `other` molecule (9 authorised / 5 other). UK FSA remains under assessment, US FDA lawful as a dietary supplement since 29 September 2025, Switzerland requires a separate authorisation.
+
 ## [1.3.0] - 2026-12-14
 
 ### Added
